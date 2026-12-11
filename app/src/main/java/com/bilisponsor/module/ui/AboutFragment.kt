@@ -41,17 +41,14 @@ class AboutFragment : PreferenceFragmentCompat() {
     private companion object {
         private const val TITLE = "模块信息"
 
-        /**
-         * TODO: 项目主页。仓库公开后填，例如
-         * https://github.com/Xposed-Modules-Repo/io.github.zheshilimao.biliSB.lsposed
-         */
-        private const val PROJECT_URL = ""
+        /** 开发者仓库主页。 */
+        private const val PROJECT_URL = "https://github.com/zheshilimao/BiliSB"
 
         /**
-         * TODO: 捐赠。跳转到 README 的打赏区即可，二维码图片随仓库发布：
-         * https://github.com/Xposed-Modules-Repo/io.github.zheshilimao.biliSB.lsposed#打赏
+         * 捐赠。跳到仓库 README 的打赏区，二维码图片随仓库发布：
+         * docs/donate/alipay-qr.jpg、docs/donate/wechat-reward.png
          */
-        private const val DONATE_URL = ""
+        private const val DONATE_URL = "https://github.com/zheshilimao/BiliSB#打赏"
 
         /** The host version this build was made and tested against. */
         private const val ADAPTED_VERSION = "9.22.0"
