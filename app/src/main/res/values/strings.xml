@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      LSPosed 2.x reads the summary of the module list from the application's
+      `android:description`, which has to be a real string resource. The same
+      text is still duplicated in `META-INF/xposed/module.prop` for older
+      frameworks, which read it from there.
+    -->
+    <string name="xposed_description">哔哩哔哩「我的 - 设置 - 空降助手」进行模块设置。</string>
+</resources>

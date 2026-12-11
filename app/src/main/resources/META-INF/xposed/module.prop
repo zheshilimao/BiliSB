@@ -1,0 +1,9 @@
+name=B站空降助手
+version=1.1.0
+versionCode=11
+author=BiliSB
+description=哔哩哔哩「我的 - 设置 - 空降助手」进行模块设置。
+minApiVersion=102
+targetApiVersion=102
+staticScope=true
+exceptionMode=protective

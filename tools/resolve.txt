@@ -1,0 +1,1080 @@
+[classes3.dex] Lah82;::getCid[] -> J code=0
+[classes3.dex] Ls5q0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/HistoryNode$b;::getCid[] -> J code=1507492
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/HistoryNode;::getCid[] -> J code=1508496
+[classes3.dex] Lf0y1;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/Page$b;::getCid[] -> J code=1605236
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/Page;::getCid[] -> J code=1606492
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/RelateAVCard$b;::getCid[] -> J code=1629392
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/RelateAVCard;::getCid[] -> J code=1630640
+[classes3.dex] Lytw2;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/UgcEpisode$b;::getCid[] -> J code=1777976
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/UgcEpisode;::getCid[] -> J code=1779344
+[classes3.dex] Lta13;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/ViewEpisode$b;::getCid[] -> J code=1828916
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/common/ViewEpisode;::getCid[] -> J code=1832584
+[classes3.dex] Lrs9;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/Arc$b;::getCid[] -> J code=1885160
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/Arc;::getCid[] -> J code=1892280
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/a;::getBizType[] -> Lcom/bapis/bilibili/mall/tab3/viewunite/v1/BizType; code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/OperationCard$b;::getBizType[] -> Lcom/bapis/bilibili/mall/tab3/viewunite/v1/BizType; code=1956092
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/OperationCard;::getBizType[] -> Lcom/bapis/bilibili/mall/tab3/viewunite/v1/BizType; code=1962172
+[classes3.dex] Ly813;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/ViewBase$b;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=2036068
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/ViewBase;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=2037028
+[classes3.dex] Lmf13;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/ViewProgressReq$b;::getCid[] -> J code=2042736
+[classes3.dex] Lcom/bapis/bilibili/mall/tab3/viewunite/v1/ViewProgressReq;::getCid[] -> J code=2043848
+[classes3.dex] Lmz21;::getBizType[] -> Ljava/lang/String; code=0
+[classes3.dex] Lcom/bapis/bilibili/pangu/gallery/v1/ListNFTByMidReq$b;::getBizType[] -> Ljava/lang/String; code=2187600
+[classes3.dex] Lcom/bapis/bilibili/pangu/gallery/v1/ListNFTByMidReq;::getBizType[] -> Ljava/lang/String; code=2188728
+[classes3.dex] Ls612;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v1/PlayViewReq$b;::getCid[] -> J code=2242892
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v1/PlayViewReq;::getCid[] -> J code=2244300
+[classes3.dex] Llj42;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v1/ProjectReq$b;::getCid[] -> J code=2250504
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v1/ProjectReq;::getCid[] -> J code=2252100
+[classes3.dex] Ly7d0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpInlineVideo$b;::getCid[] -> J code=2349348
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpInlineVideo;::getCid[] -> J code=2350320
+[classes3.dex] Lz7d0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpPreVideo$b;::getCid[] -> J code=2351208
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpPreVideo;::getCid[] -> J code=2352140
+[classes3.dex] Ll8d0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpisodeAdvertisementInfo$b;::getCid[] -> J code=2357864
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpisodeAdvertisementInfo;::getCid[] -> J code=2359120
+[classes3.dex] Ld9d0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpisodeInfo$b;::getCid[] -> J code=2362436
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/EpisodeInfo;::getCid[] -> J code=2363820
+[classes3.dex] Lt5q0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/HistoryNode$b;::getCid[] -> J code=2381184
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/HistoryNode;::getCid[] -> J code=2382188
+[classes3.dex] Lt7q1;::getAvid[] -> J code=0
+[classes3.dex] Lt7q1;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/MultiView$b;::getAvid[] -> J code=2526564
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/MultiView$b;::getCid[] -> J code=2526600
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/MultiView;::getAvid[] -> J code=2527608
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/MultiView;::getCid[] -> J code=2527632
+[classes3.dex] Lt612;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/PlayViewReq$b;::getCid[] -> J code=2578504
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/PlayViewReq;::getCid[] -> J code=2580780
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/a0;::getAvid[] -> J code=2460432
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/a0;::getCid[] -> J code=2460456
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/o;::getCid[] -> J code=2429896
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/p;::getCid[] -> J code=2430856
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/r;::getCid[] -> J code=2438584
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/s;::getCid[] -> J code=2441344
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/player/v2/w;::getCid[] -> J code=2447160
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/view/v1/b;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/view/v1/PageSectionEpisodesReq$b;::getCid[] -> J code=2723068
+[classes3.dex] Lcom/bapis/bilibili/pgc/gateway/view/v1/PageSectionEpisodesReq;::getCid[] -> J code=2725380
+[classes3.dex] Lx7d0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/playershared/EpInlineVideo$b;::getCid[] -> J code=2835584
+[classes3.dex] Lcom/bapis/bilibili/playershared/EpInlineVideo;::getCid[] -> J code=2838864
+[classes3.dex] Lfcj0;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/playershared/FragmentInfo$b;::getCid[] -> J code=2857072
+[classes3.dex] Lcom/bapis/bilibili/playershared/FragmentInfo;::getCid[] -> J code=2858280
+[classes3.dex] Lcom/bapis/bilibili/playershared/KVideoVod;::getCid[] -> J code=3188632
+[classes3.dex] Ldyr1;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/playershared/Node$b;::getCid[] -> J code=3214520
+[classes3.dex] Lcom/bapis/bilibili/playershared/Node;::getCid[] -> J code=3215524
+[classes3.dex] Lls02;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/playershared/PlayArc$b;::getCid[] -> J code=3221568
+[classes3.dex] Lcom/bapis/bilibili/playershared/PlayArc;::getCid[] -> J code=3225420
+[classes3.dex] Ln713;::getCid[] -> J code=0
+[classes3.dex] Lcom/bapis/bilibili/playershared/VideoVod$b;::getCid[] -> J code=3364424
+[classes3.dex] Lcom/bapis/bilibili/playershared/VideoVod;::getCid[] -> J code=3365948
+[classes3.dex] Lcom/bapis/bilibili/playershared/g0;::getCid[] -> J code=3048896
+[classes3.dex] Lcom/bapis/bilibili/playershared/h0;::getCid[] -> J code=3055192
+[classes3.dex] Lcom/bapis/bilibili/playershared/s;::getCid[] -> J code=2989892
+[classes3.dex] Lcom/bapis/bilibili/playershared/x;::getCid[] -> J code=3009908
+[classes3.dex] Lcom/bilibili/bililive/biz/giftRights/LiveGiftComboBarCmdData;::getBizType[] -> I code=3576796
+[classes4.dex] Lcbh1;::getBizType[] -> Lcom/bapis/bilibili/polymer/community/govern/v1/BizType; code=0
+[classes4.dex] Lcks1;::getCid[] -> J code=0
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/KSearchComicCard;::getCid[] -> J code=2061912
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/OGVShare$b;::getCid[] -> J code=2443328
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/OGVShare;::getCid[] -> J code=2444500
+[classes4.dex] Lyf12;::getCid[] -> J code=0
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/PlayerArgs$b;::getCid[] -> J code=2474028
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/PlayerArgs;::getCid[] -> J code=2475420
+[classes4.dex] Lnkd2;::getCid[] -> J code=0
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/SearchComicCard$b;::getCid[] -> J code=2656072
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/SearchComicCard;::getCid[] -> J code=2658384
+[classes4.dex] Lfp03;::getCid[] -> J code=0
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/Video$b;::getCid[] -> J code=3213728
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/Video;::getCid[] -> J code=3218320
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/d1;::getCid[] -> J code=1954712
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/v0;::getCid[] -> J code=1936896
+[classes4.dex] Lcom/bapis/bilibili/polymer/app/search/v1/v3;::getCid[] -> J code=2376584
+[classes4.dex] Lcom/bapis/bilibili/polymer/community/govern/v1/LoadAntiHarassmentSettingsReq$b;::getBizType[] -> Lcom/bapis/bilibili/polymer/community/govern/v1/BizType; code=3266016
+[classes4.dex] Lcom/bapis/bilibili/polymer/community/govern/v1/LoadAntiHarassmentSettingsReq;::getBizType[] -> Lcom/bapis/bilibili/polymer/community/govern/v1/BizType; code=3266496
+[classes4.dex] Lshl2;::getBizType[] -> Lcom/bapis/bilibili/polymer/community/govern/v1/BizType; code=0
+[classes4.dex] Lcom/bapis/bilibili/polymer/community/govern/v1/StoreAntiHarassmentSettingsReq$b;::getBizType[] -> Lcom/bapis/bilibili/polymer/community/govern/v1/BizType; code=3270416
+[classes4.dex] Lcom/bapis/bilibili/polymer/community/govern/v1/StoreAntiHarassmentSettingsReq;::getBizType[] -> Lcom/bapis/bilibili/polymer/community/govern/v1/BizType; code=3271020
+[classes4.dex] Lcom/bilibili/ad/adview/nonstand/plantseeds/danmaku/plantseeds/GoodsLikeExtraReceive$NeuronsReportParams;::getCid[] -> Ljava/lang/String; code=3694792
+[classes4.dex] Lcom/bilibili/bililive/extension/api/home/data/PlayerArgs;::getCid[] -> J code=3790116
+[classes4.dex] Lcom/bilibili/bplus/im/conversation/video/IMVideoPlayerFragment$a;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3918836
+[classes4.dex] Lcom/bilibili/search2/api/BaseSearchItem$OgvShare;::getCid[] -> J code=3946332
+[classes4.dex] Loy80;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1314932
+[classes4.dex] Lxf12;::getCid[] -> J code=0
+[classes4.dex] Lzjk1;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1402380
+[classes5.dex] Lcom/bilibili/ad/adview/videodetail/danmakuv2/bean/AdMonitorInfo;::getCid[] -> J code=3360544
+[classes5.dex] Lcom/bilibili/ad/imax/impl/widget/HdImaxToolbar;::getAvid[] -> Ljava/lang/String; code=3979628
+[classes5.dex] Lcom/bilibili/ad/imax/impl/widget/ImaxToolbar;::getAvid[] -> Ljava/lang/String; code=3984132
+[classes5.dex] Lcom/bilibili/ad/imax/player/widget/IMaxPlayerPlayerDislikeWidget;::getAvid[] -> Ljava/lang/String; code=3993892
+[classes5.dex] Lcom/bilibili/ad/imax/player/widget/IMaxPlayerPlayerLikeWidget;::getAvid[] -> Ljava/lang/String; code=3996924
+[classes5.dex] Lcom/bilibili/adcommon/data/model/AdRelateItem$Stat;::getAvid[] -> J code=4269448
+[classes5.dex] Lcom/bilibili/adcommon/data/model/BaseInfoItem;::getAvid[] -> J code=4301116
+[classes5.dex] Lcom/bilibili/adcommon/data/model/ConfigBean;::getAvid[] -> Ljava/lang/String; code=4374996
+[classes5.dex] Lcom/bilibili/adcommon/data/model/Icon;::getCid[] -> J code=4447064
+[classes5.dex] Lcom/bilibili/adcommon/data/model/ReportAvInfo;::getAvid[] -> Ljava/lang/String; code=4475272
+[classes5.dex] Lcom/bilibili/adcommon/data/model/ReportAvInfo;::getCid[] -> Ljava/lang/String; code=4475296
+[classes5.dex] Lcom/bilibili/adcommon/data/model/SourceContent$Stat;::getAvid[] -> J code=4486876
+[classes5.dex] Lcom/bilibili/adcommon/data/model/VideoBean;::getAvid[] -> J code=4543168
+[classes5.dex] Lcom/bilibili/adcommon/data/model/VideoBean;::getCid[] -> J code=4543204
+[classes5.dex] Lcom/bilibili/adcommon/data/model/VideoBean;::getCid[] -> Ljava/lang/String; code=4541804
+[classes5.dex] Lcom/bilibili/adcommon/utils/AdVideoExtraParam;::getAvid[] -> J code=4601796
+[classes5.dex] Lcom/bilibili/adcommon/utils/AdVideoExtraParam;::getCid[] -> J code=4601820
+[classes5.dex] Lcom/bilibili/adcommon/utils/a$a;::getAvid[] -> Ljava/lang/String; code=0
+[classes5.dex] Lcom/bilibili/adcommon/utils/a$a;::getCid[] -> Ljava/lang/String; code=0
+[classes5.dex] Lcom/bilibili/app/comm/bh/BiliWebBackForwardList;::getCurrentIndex[] -> I code=4888428
+[classes5.dex] Lcom/bilibili/app/comm/bh/BiliWebView$a;::getCurrentIndex[] -> I code=4896064
+[classes5.dex] Le2s0;::getCurrentIndex[] -> I code=0
+[classes5.dex] Lcom/bilibili/app/comm/bh/NativeWebView$b;::getCurrentIndex[] -> I code=4919676
+[classes5.dex] Lcom/bilibili/app/comm/bh/x5/X5WebView$e;::getCurrentIndex[] -> I code=4938536
+[classes5.dex] Lcom/bilibili/gripper/api/ad/biz/videodetail/piece/PieceReportData;::getAvid[] -> J code=5861304
+[classes5.dex] Lcom/bilibili/gripper/api/ad/biz/videodetail/piece/PieceReportData;::getCid[] -> J code=5861328
+[classes5.dex] Lcom/bilibili/gripper/api/ad/core/download/GameInitParam;::getAvid[] -> Ljava/lang/String; code=5880224
+[classes5.dex] Lcom/bilibili/gripper/api/ad/core/player/AdPlayerReportParams;::getAvid[] -> J code=5892980
+[classes5.dex] Lcom/bilibili/gripper/api/ad/core/player/AdPlayerReportParams;::getCid[] -> J code=5893004
+[classes5.dex] Lcom/bilibili/player/history/business/AdHistoryKeyParams;::getCid[] -> J code=5947004
+[classes5.dex] Lkntr/app/ad/biz/videodetail/pausedpage/api/PausedPageDynamicRequest;::getCid[] -> J code=6000052
+[classes5.dex] Lpdw0;::getAvid[] -> J code=2619844
+[classes6.dex] Lb1x0;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3028756
+[classes6.dex] Lcom/bilibili/app/comment/ext/chronos/Resource;::getBizType[] -> Ljava/lang/Integer; code=3588336
+[classes6.dex] Lcom/bilibili/app/gemini/base/player/GeminiCommonPlayableParams;::getAvid[] -> J code=4098124
+[classes6.dex] Lcom/bilibili/app/gemini/base/player/GeminiCommonPlayableParams;::getCid[] -> J code=4098148
+[classes6.dex] Lcom/bilibili/app/gemini/base/player/GeminiCommonPlayableParams;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=4097012
+[classes6.dex] Lcom/bilibili/app/gemini/base/player/GeminiCommonResolverParams;::getAvid[] -> J code=4101404
+[classes6.dex] Lcom/bilibili/app/gemini/base/player/GeminiCommonResolverParams;::getCid[] -> J code=4101428
+[classes6.dex] Lcom/bilibili/app/gemini/player/feature/snapshot/GeminiSnapshotGifWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4128876
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/PlayerNextWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4172032
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/forward/GeminiSeekForwardOrBackwardWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4207780
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/like/RecommendParams;::getAvid[] -> J code=4222208
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/progress/GeminiDurationTextWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4230212
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/progress/GeminiHeatPeakView;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4232600
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/progress/GeminiPositionPureTextWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4234260
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/progress/GeminiProgressTextWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4236288
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/speed/GeminiHalfSpeedWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4250388
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/story/GeminiPlayerFullStoryWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4253068
+[classes6.dex] Lcom/bilibili/app/gemini/player/widget/story/GeminiPlayerFullscreenWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4256264
+[classes6.dex] Lcom/bilibili/app/gemini/ugc/feature/GeminiPlayerChargeWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=4289048
+[classes6.dex] Lcom/bilibili/biligame/api/GameVideoInfo;::getCid[] -> Ljava/lang/String; code=5222060
+[classes6.dex] Lcom/bilibili/biligame/api/bean/discover/GameTopicVideo;::getCid[] -> Ljava/lang/String; code=5225924
+[classes6.dex] Lcom/bilibili/biligame/kntr/common/bean/KBiligame;::getCid[] -> Ljava/lang/String; code=5766240
+[classes6.dex] Lcom/bilibili/biligame/video/GamePlayableParams;::getCid[] -> J code=5948864
+[classes6.dex] Lcom/bilibili/biligame/video/GamePlayableParams;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=5948312
+[classes6.dex] Lcom/bilibili/bililive/listplayer/videonew/player/InlineLivePlayableParams;::getResolveParams[] -> Lbilibili/live/app/service/resolver/LiveResolveParams; code=5982868
+[classes6.dex] Lcom/bilibili/bililive/listplayer/videonew/player/InlineLivePlayableParams;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=5982916
+[classes6.dex] Lcom/bilibili/bililive/listplayer/videonew/player/InlineUgcPlayableParams;::getAvid[] -> J code=5984496
+[classes6.dex] Lcom/bilibili/bililive/listplayer/videonew/player/InlineUgcPlayableParams;::getCid[] -> J code=5984520
+[classes6.dex] Lcom/bilibili/bililive/listplayer/videonew/player/InlineUgcPlayableParams;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=5983880
+[classes6.dex] Lcom/bilibili/ogv/pub/play/OGVPlayableParams;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=6080424
+[classes6.dex] Lg8j;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1977988
+[classes6.dex] Lnpn0;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=2935512
+[classes6.dex] Ltv/danmaku/bili/downloadeshare/DownloadShareParameter;::getAvid[] -> J code=6176284
+[classes6.dex] Ltv/danmaku/bili/downloadeshare/DownloadShareParameter;::getCid[] -> J code=6176308
+[classes6.dex] Lyin0;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=2903656
+[classes7.dex] Lcom/bilibili/biligame/ui/gamedetail/DetailRequestParams;::getAvid[] -> Ljava/lang/String; code=4313928
+[classes7.dex] Lcom/bilibili/biligame/ui/home/bean/BiligameHomeFeedCommon;::getCid[] -> Ljava/lang/String; code=4483324
+[classes7.dex] Lcom/bilibili/biligame/ui/home/bean/BiligameHomeFeedVideo;::getCid[] -> Ljava/lang/String; code=4484992
+[classes7.dex] Lcom/bilibili/biligame/ui/strategy/bean/BiliGameVideoPageBean;::getCid[] -> Ljava/lang/String; code=5038988
+[classes7.dex] Lcom/bilibili/biligame/ui/widget/bean/GameWidgetPostInfo;::getAvid[] -> Ljava/lang/String; code=5078668
+[classes7.dex] Lcom/bilibili/bililive/videoliveplayer/net/beans/gift/LiveInteractiveGiftComboBarEffect;::getBizType[] -> I code=6730308
+[classes7.dex] Lcom/bilibili/gripper/api/ad/biz/videodetail/underplayer/UpperUnitedEpisodeData;::getAvid[] -> Ljava/lang/Long; code=6796152
+[classes7.dex] Lcom/bilibili/gripper/api/ad/biz/videodetail/underplayer/UpperUnitedEpisodeData;::getCid[] -> Ljava/lang/Long; code=6796176
+[classes7.dex] Lcom/bilibili/player/history/business/GameHistoryKeyParams;::getCid[] -> J code=6825904
+[classes8.dex] Lcom/bilibili/bililive/blps/core/business/share/IPlayerBundleProvider;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=0
+[classes8.dex] Lcom/bilibili/bililive/room/roomplayer/window/LivePlayerWindowView;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=5532896
+[classes8.dex] Lgts0;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=0
+[classes8.dex] Lja91;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=2688320
+[classes8.dex] Lk2t0;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=0
+[classes8.dex] Lqyd1$b;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3547940
+[classes8.dex] Lqyd1$c;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3548192
+[classes8.dex] Lvhd1;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3378184
+[classes9.dex] Lbhm1;::getAvid[] -> J code=0
+[classes9.dex] Lbhm1;::getCid[] -> J code=0
+[classes9.dex] Lcom/bapis/bilibili/app/dynamic/v2/b;::getBizType[] -> I code=0
+[classes9.dex] Lcom/bapis/bilibili/app/dynamic/v2/h;::getAvid[] -> J code=0
+[classes9.dex] Lcom/bapis/bilibili/app/dynamic/v2/h;::getCid[] -> J code=0
+[classes9.dex] Lcom/bilibili/bplus/followingcard/api/entity/cardBean/OgvSeasonRepost;::getBizType[] -> Ljava/lang/String; code=4094336
+[classes9.dex] Lcom/bilibili/chatroomsdk/RoomInfo;::getBizType[] -> I code=6208172
+[classes9.dex] Lcom/bilibili/common/chronoscommon/message/Share$DynamicSketch;::getBizType[] -> Ljava/lang/Integer; code=6214060
+[classes9.dex] Lehm1;::getBizType[] -> I code=0
+[classes9.dex] Lfhm1;::getAvid[] -> J code=0
+[classes9.dex] Lfhm1;::getCid[] -> J code=0
+[classes9.dex] Lghm1;::getAvid[] -> J code=0
+[classes9.dex] Lghm1;::getCid[] -> J code=0
+[classes9.dex] Lhhm1;::getAvid[] -> J code=0
+[classes9.dex] Lhhm1;::getCid[] -> J code=0
+[classes9.dex] Lkay;::getBizType[] -> J code=0
+[classes9.dex] Lshm1;::getCid[] -> J code=0
+[classes9.dex] Lwhm1;::getAvid[] -> J code=0
+[classes9.dex] Lwhm1;::getCid[] -> J code=0
+[classes9.dex] Lzgo;::getBizType[] -> Lcom/bapis/bilibili/app/dynamic/v2/LinkNodeType; code=0
+[classes10.dex] Lcom/bilibili/adcommon/data/model/AdSeasonInfo;::getCid[] -> J code=4147992
+[classes10.dex] Lcom/bilibili/gripper/api/ad/core/player/report/AdVideoInfo;::getAvid[] -> J code=5106080
+[classes10.dex] Lcom/bilibili/gripper/api/ad/core/player/report/AdVideoInfo;::getCid[] -> J code=5106104
+[classes10.dex] Lcom/bilibili/gripper/api/ad/reward/ChargeLoadContext;::getAvid[] -> J code=5108480
+[classes10.dex] Lcom/bilibili/lib/accounts/LoginParams;::getCid[] -> Ljava/lang/String; code=5660252
+[classes10.dex] Lcom/bilibili/lib/accounts/RegisterParams;::getCid[] -> Ljava/lang/String; code=5663092
+[classes10.dex] Lkntr/app/ad/base/protocol/click/ClickVideoInfo;::getAvid[] -> J code=6420940
+[classes10.dex] Lkntr/app/ad/base/protocol/click/ClickVideoInfo;::getCid[] -> J code=6420964
+[classes10.dex] Lkntr/common/share/domain/v1/ShareDynamicContent;::getCid[] -> Ljava/lang/String; code=6434896
+[classes11.dex] Lcom/bilibili/lib/facialrecognition/FacialParams;::getBizType[] -> Ljava/lang/String; code=4130956
+[classes11.dex] Lcom/bilibili/lib/fasthybrid/playlet/native/model/CoinConsumeRequest;::getCid[] -> Ljava/lang/String; code=5207972
+[classes11.dex] Lcom/bilibili/lib/fasthybrid/playlet/native/model/IncentiveConsumeRequest;::getCid[] -> Ljava/lang/String; code=5213656
+[classes11.dex] Lcom/bilibili/lib/fasthybrid/playlet/native/model/frontend/FrontendEpisodeInfo;::getCid[] -> Ljava/lang/Long; code=5230948
+[classes11.dex] Lcom/bilibili/lib/fasthybrid/playlet/native/repository/service/OrderCreateRequest;::getCid[] -> Ljava/lang/String; code=5272072
+[classes11.dex] Lcom/bilibili/lib/fasthybrid/runtime/component/nativeview/video/bili/BiliVideoIdResponse;::getCid[] -> J code=5930204
+[classes12.dex] Lad31;::getAvid[] -> J code=2649260
+[classes12.dex] Lcab0;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=2418212
+[classes12.dex] Lcom/bilibili/infoc/protobuf/InfocProto$AppPlayerInfo;::getAvid[] -> Ljava/lang/String; code=3631944
+[classes12.dex] Lcom/bilibili/infoc/protobuf/InfocProto$AppPlayerInfo;::getCid[] -> Ljava/lang/String; code=3631968
+[classes12.dex] Lcom/bilibili/lib/fasthybrid/uimodule/widget/appvideo/VideoHandler$setPlayerDataSource$playableParams$1;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3741780
+[classes12.dex] Lcom/bilibili/lib/fasthybrid/uimodule/widget/appvideo/VideoId;::getCid[] -> J code=3769232
+[classes12.dex] Lcom/bilibili/lib/fasthybrid/uimodule/widget/playet/bean/EpisodeInfo;::getCid[] -> J code=4036592
+[classes12.dex] Lcom/bilibili/lib/fasthybrid/uimodule/widget/playet/g;::getCurrentIndex[] -> I code=4024896
+[classes12.dex] Lcom/bilibili/lib/neuron/api/StandardBizEvents$Player;::getAvid[] -> Ljava/lang/String; code=0
+[classes12.dex] Lcom/bilibili/lib/neuron/api/StandardBizEvents$Player;::getCid[] -> Ljava/lang/String; code=0
+[classes12.dex] Lcom/bilibili/lib/neuron/core/a$f;::getAvid[] -> Ljava/lang/String; code=4622068
+[classes12.dex] Lcom/bilibili/lib/neuron/core/a$f;::getCid[] -> Ljava/lang/String; code=4622096
+[classes12.dex] Lcom/bilibili/lib/neuron/core/cache/NeuronStorage$AppPlayerInfo;::getAvid[] -> Ljava/lang/String; code=4638032
+[classes12.dex] Lcom/bilibili/lib/neuron/core/cache/NeuronStorage$AppPlayerInfo;::getCid[] -> Ljava/lang/String; code=4638056
+[classes12.dex] Lcom/bilibili/lib/neuron/internal/storage/InfoRawProto$AppPlayerInfo;::getAvid[] -> Ljava/lang/String; code=4674564
+[classes12.dex] Lcom/bilibili/lib/neuron/internal/storage/InfoRawProto$AppPlayerInfo;::getCid[] -> Ljava/lang/String; code=4674588
+[classes12.dex] Lcom/bilibili/lib/projection/ProjectionClient$a;::getCurrentIndex[] -> I code=0
+[classes12.dex] Lcom/bilibili/lib/projection/internal/api/model/CloudPlayInfo;::getCid[] -> Ljava/lang/String; code=4864908
+[classes12.dex] Lcom/bilibili/lib/projection/internal/api/model/ProjectionPlayInfo;::getCid[] -> Ljava/lang/String; code=4876884
+[classes12.dex] Lcom/bilibili/lib/projection/internal/client/a$a;::getCurrentIndex[] -> I code=4885300
+[classes12.dex] Lcom/bilibili/lib/projection/internal/link/NvaExtContent;::getCid[] -> J code=4946924
+[classes12.dex] Lcom/bilibili/lib/projection/internal/projectionitem/base/StandardProjectionItem;::getAvid[] -> J code=0
+[classes12.dex] Lcom/bilibili/lib/projection/internal/projectionitem/base/StandardProjectionItem;::getCid[] -> J code=0
+[classes12.dex] Lcom/bilibili/lib/projection/internal/projectionitem/ProjectionItemData;::getAvid[] -> J code=4990912
+[classes12.dex] Lcom/bilibili/lib/projection/internal/projectionitem/ProjectionItemData;::getCid[] -> J code=4990960
+[classes12.dex] Lcom/bilibili/lib/projection/internal/projectionitem/ProjectionLiveItemData;::getAvid[] -> J code=4994192
+[classes12.dex] Lcom/bilibili/lib/projection/internal/projectionitem/ProjectionLiveItemData;::getCid[] -> J code=4994240
+[classes12.dex] Lcom/bilibili/lib/resmanager/core/CacheEntry;::getBizType[] -> Ljava/lang/String; code=5127476
+[classes12.dex] Lju92;::getBizType[] -> Ljava/lang/String; code=0
+[classes12.dex] Lcom/bilibili/lib/stagger/internal/KStaggerAdapter$KMPResource;::getBizType[] -> Ljava/lang/String; code=5246940
+[classes12.dex] Ld6z0;::getCid[] -> Ljava/lang/String; code=0
+[classes12.dex] Lfv92;::getBizType[] -> Ljava/lang/String; code=3313844
+[classes12.dex] Lqe31;::getAvid[] -> J code=2663108
+[classes12.dex] Lt61;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=1644048
+[classes12.dex] Ltu92;::getBizType[] -> Ljava/lang/String; code=3313332
+[classes12.dex] Lxp42;::getCid[] -> Ljava/lang/String; code=3222964
+[classes12.dex] Lyec2;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3346092
+[classes12.dex] Lzc31;::getAvid[] -> J code=2648404
+[classes12.dex] Lzz41;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=2838676
+[classes13.dex] Lap1;::getAvid[] -> J code=0
+[classes13.dex] Lap1;::getCid[] -> J code=0
+[classes13.dex] Lcom/bapis/bilibili/ad/v1/AdAutoPlayVideoDto$b;::getAvid[] -> J code=4967208
+[classes13.dex] Lcom/bapis/bilibili/ad/v1/AdAutoPlayVideoDto$b;::getCid[] -> J code=4967280
+[classes13.dex] Lcom/bapis/bilibili/ad/v1/AdAutoPlayVideoDto;::getAvid[] -> J code=4970228
+[classes13.dex] Lcom/bapis/bilibili/ad/v1/AdAutoPlayVideoDto;::getCid[] -> J code=4970276
+[classes13.dex] Lcom/bapis/bilibili/ad/v1/KAdAutoPlayVideoDto;::getAvid[] -> J code=5220064
+[classes13.dex] Lcom/bapis/bilibili/ad/v1/KAdAutoPlayVideoDto;::getCid[] -> J code=5220112
+[classes13.dex] Lcom/bapis/bilibili/im/render/KAppointmentNotifyModule;::getBizType[] -> Lcom/bapis/bilibili/im/render/KAppointmentNotifyBizType; code=5973012
+[classes13.dex] Lcom/bapis/bilibili/im/render/b1;::getAvid[] -> J code=6127240
+[classes13.dex] Lcom/bapis/bilibili/im/render/o0;::getAvid[] -> J code=6085872
+[classes15.dex] Ltv/danmaku/biliplayerv2/service/Video$PlayableParams;::getBizType[] -> Ltv/danmaku/videoplayer/coreV2/VideoBizType; code=7343296
+[classes15.dex] Ltv/danmaku/biliplayerv2/service/Video$PlayableParams;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=7342836
+[classes15.dex] Lhfq1;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3678840
+[classes15.dex] Lkww0;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=2942176
+[classes15.dex] Lm3l1;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3603392
+[classes15.dex] Lp8l1;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=3603556
+[classes15.dex] Ltv/danmaku/biliplayerv2/service/Video$DisplayParams;::getAvid[] -> J code=7341836
+[classes15.dex] Ltv/danmaku/biliplayerv2/service/Video$DisplayParams;::getCid[] -> J code=7341860
+[classes15.dex] Ltv/danmaku/video/resolver/UGCResolverParams;::getAvid[] -> J code=7353300
+[classes15.dex] Ltv/danmaku/video/resolver/UGCResolverParams;::getCid[] -> J code=7353324
+[classes16.dex] Lcom/bilibili/pegasus/PegasusHolderData;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=0
+[classes16.dex] Lcom/bilibili/pegasus/data/base/BasePegasusData;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=4422448
+[classes16.dex] Lq6s0;::getAvid[] -> J code=0
+[classes16.dex] Lapu$a;::getAvid[] -> J code=2012508
+[classes16.dex] Lr6s0;::getAvid[] -> J code=0
+[classes16.dex] Lbpu$a;::getAvid[] -> J code=2013196
+[classes16.dex] Lo0f;::getBizType[] -> Lcom/bilibili/bililive/extension/api/home/data/BizType; code=1782984
+[classes16.dex] Lcom/bilibili/bililive/extension/api/home/data/LiveBannerVideoData;::getBizType[] -> Lcom/bilibili/bililive/extension/api/home/data/BizType; code=3627844
+[classes16.dex] Lcom/bilibili/bililive/extension/api/home/data/LiveStaticData;::getBizType[] -> Lcom/bilibili/bililive/extension/api/home/data/BizType; code=3633400
+[classes16.dex] Lcom/bilibili/bililive/extension/api/home/data/LiveTopViewV2VideoData;::getBizType[] -> Lcom/bilibili/bililive/extension/api/home/data/BizType; code=3635100
+[classes16.dex] Lcom/bilibili/inline/utils/InlineReportParam;::getCid[] -> J code=3659208
+[classes16.dex] Ll5u0;::getCid[] -> J code=2336124
+[classes16.dex] Lcom/bilibili/pegasus/api/modelv2/AdItem;::getCid[] -> J code=4003244
+[classes16.dex] Lcom/bilibili/pegasus/channelv3/feed/item/ChannelDetailLargeCoverItem;::getCid[] -> J code=4099864
+[classes16.dex] Lcom/bilibili/pegasus/verticaltab/api/model/VerticalLargeCoverV7Item;::getCid[] -> J code=4662680
+[classes16.dex] Lcom/bilibili/pegasus/verticaltab/api/model/VerticalLargeCoverV9Item;::getCid[] -> J code=4664152
+[classes16.dex] Lcom/bilibili/pegasus/verticaltab/api/model/VerticalSmallCoverV2Item;::getCid[] -> J code=4665244
+[classes16.dex] Lcom/bilibili/playerbizcommon/features/interactvideo/model/Video;::getCid[] -> J code=4850036
+[classes16.dex] Lths0;::getAvid[] -> J code=0
+[classes16.dex] Lcom/bilibili/playerbizcommon/playerinput/a;::getAvid[] -> J code=4905808
+[classes16.dex] Lcom/bilibili/playerbizcommonv2/danmaku/setting/PlayerDanmakuSettingWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=5192792
+[classes16.dex] Lcom/bilibili/playerbizcommonv2/widget/base/PlayerProgressTextWidget;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=5311328
+[classes16.dex] Lcom/bilibili/playerbizcommonv2/widget/seek/v3/PlayerSeekWidget3;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=5386392
+[classes16.dex] Lcom/bilibili/search2/api/BaseSearchInlineData$Video;::getCid[] -> Ljava/lang/Long; code=5845476
+[classes16.dex] Lcom/bilibili/search2/api/BaseSearchItem$ShareVideo;::getCid[] -> J code=5848960
+[classes16.dex] Lcom/bilibili/search2/api/SearchComicItem;::getCid[] -> J code=5884316
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::<clinit>[] -> V acc=0x10008 code=6073204
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentPlayUrl$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'Z', 'I', 'Ljava/lang/Object;'] -> Ljava/lang/String; acc=0x1009 code=6073148
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getPlaySpeed$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'Z', 'I', 'Ljava/lang/Object;'] -> F acc=0x1009 code=6073092
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::seekTo$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'I', 'Z', 'I', 'Ljava/lang/Object;'] -> V acc=0x1009 code=6073232
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setDashAuto$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'Z', 'I', 'I', 'I', 'Ljava/lang/Object;'] -> V acc=0x1009 code=6073312
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMediaResource$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'Lcom/bilibili/lib/media/resource/MediaResource;', 'Z', 'Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams;', 'I', 'Ljava/lang/Object;'] -> V acc=0x1009 code=6073376
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMediaResource$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'Ltv/danmaku/videoplayer/coreV2/MediaItem;', 'Lcom/bilibili/lib/media/resource/MediaResource;', 'Z', 'Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams;', 'I', 'Ljava/lang/Object;'] -> V acc=0x1009 code=6073428
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::switchAutoQuality$default['Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;', 'I', 'I', 'I', 'Ljava/lang/Object;'] -> V acc=0x1009 code=6073480
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::acquireDisablePlayLock['Ljava/lang/String;'] -> Ltv/danmaku/biliplayerv2/service/lock/DisablePlayLock; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addAssetUpdateObserver['Lzvr0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addMediaCenterObserver['Li3u0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addMediaResourceObserver['Ltv/danmaku/biliplayerv2/service/IMediaResourceObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerClockChangedObserver['Lkju0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerLoopObserver['Leku0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerOnRawDataWriteObserver['Lf3v1;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerOnTrackInfoObserver['Lg5v1;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerReleaseObserver['Ltv/danmaku/biliplayerv2/service/IPlayerReleaseObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerSourceObserver['Ltku0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addPlayerSpeedChangedObserver['Ltv/danmaku/biliplayerv2/service/IPlayerSpeedChangedObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addRenderStartObserver['Ltv/danmaku/biliplayerv2/service/IRenderStartObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::addSeekInterceptor['Lmpu0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::clearVideoFrame[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::createMediaItem['Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams;', 'Lcom/bilibili/lib/media/resource/MediaResource;'] -> Ltv/danmaku/videoplayer/coreV2/MediaItem; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::createMultiMediaContext['Ltv/danmaku/videoplayer/coreV2/IMediaPlayParams;'] -> Ltv/danmaku/videoplayer/coreV2/a; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getAudioOnly[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getAudioStreamsIndex[] -> [I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getBufferedPercentage[] -> F acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentAudioIndex[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentAudioStream[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentMediaItem[] -> Ltv/danmaku/videoplayer/coreV2/MediaItem; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentPlayUrl['Z'] -> Ljava/lang/String; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentPosition[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getCurrentQuality[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getDashAuto[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getDefaultAudioIndex[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getDuration[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getMediaItemSettingInterceptor[] -> Ltv/danmaku/biliplayerv2/service/IMediaItemParamsInterceptor; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getMediaResource[] -> Lcom/bilibili/lib/media/resource/MediaResource; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getMediaSize['Ltv/danmaku/ijk/media/player/IjkMediaAsset$VideoCodecType;'] -> J acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getMeteredNetworkUrlHookListener[] -> Ltv/danmaku/biliplayerv2/service/OnMeteredNetworkUrlHookListener; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getPlayFailReason[] -> Ljava/lang/String; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getPlaySpeed['Z'] -> F acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getPlayerCodecConfig[] -> Lcom/bilibili/lib/media/resource/PlayerCodecConfig; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getRealCurrentPosition[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getRealDuration[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getStartStreamIdSelector[] -> Lfsu0; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getState[] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getTcpSpeed[] -> J acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getVideoFps[] -> F acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::getVolume[] -> Lkotlin/Pair; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::interceptSeekTarget['I'] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::isBufferLimit[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::isCorePlayerActive[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::isMiniPlayerAvailable[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::isProjectionScreenAvailable[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::isThirdPlayer[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::isVariableResolutionRatio[] -> Ljava/lang/Boolean; acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::pause[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::play[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::playFromShared['Lkotlin/jvm/functions/Function0;', 'Lkotlin/jvm/functions/Function0;'] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerBufferingState['Ltv/danmaku/biliplayerv2/service/BufferingObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerPlayerErrorObserver['Ltv/danmaku/biliplayerv2/service/PlayerErrorObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerPlayerProgressObserver['Ltv/danmaku/biliplayerv2/service/PlayerProgressObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerPlayerProgressRangeObserver['Ltv/danmaku/biliplayerv2/clock/PlayerProgressRangeObserver;', 'J', 'J'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerSeekObserver['Ltv/danmaku/biliplayerv2/service/PlayerSeekObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerState['Ltv/danmaku/biliplayerv2/service/PlayerStateObserver;', '[I'] -> V acc=0x481 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::registerVolumeChangeObserver['Lke22;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::releaseDisablePlayLock['Ltv/danmaku/biliplayerv2/service/lock/DisablePlayLock;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::releaseMultiMediaContext['Ltv/danmaku/videoplayer/coreV2/a;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removeAssetUpdateObserver['Lzvr0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removeCurrentSource[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removeMediaCenterObserver['Li3u0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removeMediaResourceObserver['Ltv/danmaku/biliplayerv2/service/IMediaResourceObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerClockChangedObserver['Lkju0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerLoopObserver['Leku0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerOnRawDataWriteObserver['Lf3v1;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerOnTrackInfoObserver['Lg5v1;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerReleaseObserver['Ltv/danmaku/biliplayerv2/service/IPlayerReleaseObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerSourceObserver['Ltku0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removePlayerSpeedChangedObserver['Ltv/danmaku/biliplayerv2/service/IPlayerSpeedChangedObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removeRenderStartObserver['Ltv/danmaku/biliplayerv2/service/IRenderStartObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::removeSeekInterceptor['Lmpu0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::resetAudioIndex[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::resume[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::seekTo['I'] -> V acc=0x1 code=6073284
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::seekTo['I', 'Z'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setAssetUpdateListener['Ljwu1;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setAudioIndex['Ljava/lang/Integer;'] -> I acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setAudioOnly['Z'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setAudioStreamId['I'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setBufferLimit['Z'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setCurrentPositionInterceptor['Lv8s0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setDashAuto['Z', 'I', 'I'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setDurationInterceptor['Lfbs0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setLooping['Z'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMediaItemSettingInterceptor['Ltv/danmaku/biliplayerv2/service/IMediaItemParamsInterceptor;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMediaResource['Lcom/bilibili/lib/media/resource/MediaResource;', 'Z', 'Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMediaResource['Ltv/danmaku/videoplayer/coreV2/MediaItem;', 'Lcom/bilibili/lib/media/resource/MediaResource;', 'Z', 'Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMeteredNetworkUrlHookListener['Ltv/danmaku/biliplayerv2/service/OnMeteredNetworkUrlHookListener;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setMiniPlayerAvailable['Z'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setPlaySpeed['F'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setPlayerPerformanceListener['Ltv/danmaku/biliplayerv2/service/IPlayerPerformanceListener;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setProjectionScreenAvailable['Z'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setStartStreamIdSelector['Lfsu0;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::setVolume['F', 'F'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::stop[] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::supportMiniPlayer[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::supportProjectionScreen[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::supportQuality['I'] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::switchAutoQuality['I', 'I'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::switchQuality['I'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::tryToRestoreFromShutDownByOthers[] -> Z acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterBufferingState['Ltv/danmaku/biliplayerv2/service/BufferingObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterPlayerErrorObserver['Ltv/danmaku/biliplayerv2/service/PlayerErrorObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterPlayerProgressObserver['Ltv/danmaku/biliplayerv2/service/PlayerProgressObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterPlayerProgressRangeObserver['Ltv/danmaku/biliplayerv2/clock/PlayerProgressRangeObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterSeekObserver['Ltv/danmaku/biliplayerv2/service/PlayerSeekObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterState['Ltv/danmaku/biliplayerv2/service/PlayerStateObserver;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::unregisterVolumeChangeObserver['Lke22;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::updateMediaResource['Lcom/bilibili/lib/media/resource/MediaResource;'] -> V acc=0x401 code=0
+[classes16.dex] IN Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;::updateP2PParams['Ltv/danmaku/videoplayer/coreV2/transformer/P2PParams;'] -> V acc=0x401 code=0
+[classes16.dex] Lk5q0;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=2302724
+[classes16.dex] Lma90;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=2184612
+[classes16.dex] Ltpp2;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=3412984
+[classes16.dex] Ly682;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=3184284
+[classes16.dex] Lz6f0;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=2239820
+[classes17.dex] Lcom/bilibili/playerbizcommon/features/interactvideo/model/Story;::getCid[] -> J code=3339548
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/ad/PageAdRepository$a;::getAvid[] -> Ljava/lang/String; code=5617500
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/ad/PageAdRepository$a;::getCid[] -> Ljava/lang/String; code=5617568
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/interactvideo/model/InteractiveVideoJumpNode$Request;::getCid[] -> J code=5858936
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/interactvideo/model/InteractiveVideoPreSelectionNode$Request;::getCid[] -> Ljava/lang/String; code=5859176
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/toolbar/MenuService$a;::getAvid[] -> J code=0
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/toolbar/MenuService$a;::getCid[] -> J code=0
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/toolbar/a;::getAvid[] -> J code=6457592
+[classes17.dex] Lcom/bilibili/ship/theseus/united/page/toolbar/a;::getCid[] -> J code=6457640
+[classes17.dex] Lj4r;::getAvid[] -> J code=2114296
+[classes17.dex] Lj4r;::getCid[] -> J code=2114328
+[classes17.dex] Lqew2;::getAvid[] -> J code=3214584
+[classes17.dex] Lqew2;::getCid[] -> J code=3214616
+[classes17.dex] Lvy70;::getAvid[] -> Ljava/lang/String; code=2218484
+[classes17.dex] Lxyt1;::getAvid[] -> J code=2560044
+[classes17.dex] Lxyt1;::getCid[] -> J code=2560076
+[classes17.dex] Lzs22;::getAvid[] -> J code=2671024
+[classes17.dex] Lzs22;::getCid[] -> J code=2671068
+[classes18.dex] Lbd8;::getAvid[] -> Ljava/lang/String; code=0
+[classes18.dex] Lbd8;::getCid[] -> Ljava/lang/String; code=0
+[classes18.dex] Lcom/bilibili/gripper/api/flash/game/watchandplay/HostPlaybackVideo;::getAvid[] -> J code=4885540
+[classes18.dex] Lcom/bilibili/gripper/api/flash/game/watchandplay/HostPlaybackVideo;::getCid[] -> J code=4885564
+[classes18.dex] Ldd8;::getAvid[] -> Ljava/lang/String; code=2003720
+[classes18.dex] Ldd8;::getCid[] -> Ljava/lang/String; code=2003752
+[classes18.dex] Lf4r;::getAvid[] -> J code=2535876
+[classes18.dex] Lf4r;::getCid[] -> J code=2535908
+[classes18.dex] Lgxw2;::getAvid[] -> J code=4678876
+[classes18.dex] Lgxw2;::getCid[] -> J code=4678908
+[classes18.dex] Lkntr/common/dionysus/parser/KVideoVodScope;::getAvid[] -> J code=8338040
+[classes18.dex] Lkntr/common/dionysus/parser/KVideoVodScope;::getCid[] -> J code=8338072
+[classes18.dex] Lsyt1;::getAvid[] -> J code=4092900
+[classes18.dex] Lsyt1;::getCid[] -> J code=4092932
+[classes18.dex] Luy70;::getAvid[] -> Ljava/lang/String; code=3500852
+[classes19.dex] Lfqn2;::getCid[] -> J code=0
+[classes19.dex] Lclo2;::getCid[] -> J code=3865448
+[classes19.dex] Lcom/bilibili/story/SeasonInnerFlowRequest;::getCid[] -> J code=6828372
+[classes19.dex] Ld4n1;::getAvid[] -> J code=0
+[classes19.dex] Ld4n1;::getCid[] -> J code=0
+[classes19.dex] Lewm2;::getCid[] -> J code=3398676
+[classes19.dex] Lfd8;::getAvid[] -> Ljava/lang/String; code=1997748
+[classes19.dex] Lfd8;::getCid[] -> Ljava/lang/String; code=1997816
+[classes19.dex] Lrym;::getCid[] -> J code=2063996
+[classes19.dex] Lu6m2;::getCid[] -> J code=3237240
+[classes19.dex] Lwjn2;::getCid[] -> J code=3645564
+[classes19.dex] Lzrm1;::getAvid[] -> J code=2773628
+[classes19.dex] Lzrm1;::getCid[] -> J code=2773676
+[classes20.dex] Lcom/bilibili/upper/module/contribute/up/ui/section/bean/VideoSectionRequest;::getCid[] -> J code=5886244
+[classes20.dex] Lcom/bilibili/upper/module/contribute/up/ui/web/ManuscriptJbArchiveBean$FromVideoListBean;::getCid[] -> J code=5907768
+[classes20.dex] Lcom/bilibili/upper/module/contribute/up/ui/web/ManuscriptJbArchiveBean$ToVideoListBean;::getCid[] -> J code=5907960
+[classes20.dex] Lcom/bilibili/upper/module/uppercenter/datacenter/DataCenterBean;::getAvid[] -> Ljava/lang/String; code=6151696
+[classes20.dex] Lcom/bilibili/upper/module/uppercenter/datacenter/DataCenterBean;::getCid[] -> Ljava/lang/String; code=6151720
+[classes20.dex] Lcom/bilibili/upper/module/uppercenter/datacenter/Extra;::getAvid[] -> Ljava/lang/String; code=6153628
+[classes20.dex] Lcom/tencent/smtt/export/external/interfaces/IX5WebBackForwardList;::getCurrentIndex[] -> I code=0
+[classes20.dex] Lcom/tencent/smtt/sdk/WebBackForwardList;::getCurrentIndex[] -> I code=6464260
+[classes20.dex] Lsvr0;::getAvid[] -> J code=0
+[classes20.dex] Lxt9;::getAvid[] -> J code=1946248
+[classes21.dex] Lcom/bilibili/video/story/SeriesButton;::getAvid[] -> J code=3159288
+[classes21.dex] Lcom/bilibili/video/story/SeriesButton;::getCid[] -> J code=3159312
+[classes21.dex] Lcom/bilibili/video/story/SeriesNextEpisode;::getAvid[] -> J code=3159728
+[classes21.dex] Lcom/bilibili/video/story/SeriesNextEpisode;::getCid[] -> J code=3159752
+[classes21.dex] Lcom/bilibili/video/story/StoryDetail$Collection;::getCurrentIndex[] -> I code=3163220
+[classes21.dex] Lcom/bilibili/video/story/StoryDetail$PlayerParams;::getCid[] -> J code=3169584
+[classes21.dex] Lcom/bilibili/video/story/StoryDetail;::getCid[] -> J code=3183868
+[classes21.dex] Lcom/bilibili/video/story/StoryDetail;::getPlayerParams[] -> Lcom/bilibili/video/story/StoryDetail$PlayerParams; code=3181676
+[classes21.dex] Lcom/bilibili/video/story/action/ShareVideoInfo;::getCid[] -> J code=3254788
+[classes21.dex] Lcom/bilibili/video/story/action/widget/StoryLiveReservationWidget;::getAvid[] -> Ljava/lang/Long; code=3561536
+[classes21.dex] Lcom/bilibili/video/story/api/Page;::getCid[] -> J code=3659696
+[classes21.dex] Lcom/bilibili/video/story/api/SeasonItem;::getCid[] -> J code=3660168
+[classes21.dex] Lcom/bilibili/video/story/collection/SeasonShareSid;::getCid[] -> J code=3682036
+[classes21.dex] Lltu0;::getCurrentIndex[] -> I code=0
+[classes21.dex] Lcom/bilibili/video/story/player/StoryPagerPlayer;::getCurrentIndex[] -> I code=3809512
+[classes21.dex] Lcom/dtf/face/config/RecordBase;::getBizType[] -> Ljava/lang/String; code=4603776
+[classes21.dex] Lhsn2;::getAvid[] -> J code=0
+[classes21.dex] Ldsn2;::getAvid[] -> J code=2878048
+[classes21.dex] Ldsn2;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=2877144
+[classes22.dex] Lcom/lynx/tasm/behavior/ui/swiper/c;::getCurrentIndex[] -> I code=4709916
+[classes23.dex] Lcom/bilibili/biligame/bean/task/ConditionItem;::getCid[] -> Ljava/lang/String; code=3654888
+[classes23.dex] Lcom/mall/ui/widget/comment/external/video/bean/MallVideoSession;::getCid[] -> Ljava/lang/String; code=5670784
+[classes23.dex] Lr9q1;::getCurrentIndex[] -> I code=3258648
+[classes24.dex] Lg0y1;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/archive/v1/Page$b;::getCid[] -> J code=1177344
+[classes24.dex] Lcom/bapis/bilibili/app/archive/v1/Page;::getCid[] -> J code=1178748
+[classes24.dex] Lcom/bapis/bilibili/app/archive/v1/c;::getCid[] -> J code=1169224
+[classes24.dex] Lcom/bapis/bilibili/app/card/v1/PlayerArgs$b;::getCid[] -> J code=1447712
+[classes24.dex] Lcom/bapis/bilibili/app/card/v1/PlayerArgs;::getCid[] -> J code=1448948
+[classes24.dex] Lcom/bapis/bilibili/app/card/v1/s;::getCid[] -> J code=1336708
+[classes24.dex] Lpn03;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/click/v1/VideoMeta$b;::getCid[] -> J code=1630828
+[classes24.dex] Lcom/bapis/bilibili/app/click/v1/VideoMeta;::getCid[] -> J code=1631760
+[classes24.dex] Lmgo;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/CardPGC$b;::getCid[] -> J code=1860848
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/CardPGC;::getCid[] -> J code=1862716
+[classes24.dex] Lfmo;::getAvid[] -> J code=0
+[classes24.dex] Lfmo;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/CardUGC$b;::getAvid[] -> J code=1868348
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/CardUGC$b;::getCid[] -> J code=1868384
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/CardUGC;::getAvid[] -> J code=1869980
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/CardUGC;::getCid[] -> J code=1870004
+[classes24.dex] Lioc2;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/SVideoModulePlayer$b;::getCid[] -> J code=2112520
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v1/SVideoModulePlayer;::getCid[] -> J code=2113744
+[classes24.dex] Lw5s1;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/NoteVideoTS$b;::getCid[] -> J code=2321876
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/NoteVideoTS;::getCid[] -> J code=2323200
+[classes24.dex] Lrss1;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/OfficialRcmdArchive$b;::getCid[] -> J code=2345668
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/OfficialRcmdArchive;::getCid[] -> J code=2347324
+[classes24.dex] Lonv1;::getBizType[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/OptionItem$b;::getBizType[] -> J code=2372056
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/OptionItem;::getBizType[] -> J code=2373764
+[classes24.dex] Lxcx2;::getCid[] -> J code=0
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/UnfollowMatchReq$b;::getCid[] -> J code=3128460
+[classes24.dex] Lcom/bapis/bilibili/app/dynamic/v2/UnfollowMatchReq;::getCid[] -> J code=3129364
+[classes24.dex] Lj8r;::getAvid[] -> Ljava/lang/String; code=1062080
+[classes25.dex] Lb03;::getAvid[] -> J code=1993420
+[classes25.dex] Lkntr/common/ad/capability/report/IReportable;::getAvid[] -> J code=0
+[classes25.dex] Lezz0;::getAvid[] -> J code=4901360
+[classes25.dex] Lfzz0;::getAvid[] -> J code=4900084
+[classes25.dex] Lkntr/app/ad/base/dto/AdInfo;::getAvid[] -> J code=7164516
+[classes25.dex] Lkntr/app/ad/base/dto/AdSearchBean;::getAvid[] -> J code=7229036
+[classes25.dex] Lkntr/app/ad/base/dto/AdSeasonInfo;::getCid[] -> J code=7262056
+[classes25.dex] Lkntr/app/ad/base/dto/AdVideo;::getAvid[] -> Ljava/lang/String; code=7326356
+[classes25.dex] Lkntr/app/ad/base/dto/AdVideo;::getCid[] -> Ljava/lang/String; code=7326428
+[classes25.dex] Lkntr/app/ad/biz/videodetail/pausedpage/api/PausedPageAdRequest;::getCid[] -> J code=8416552
+[classes25.dex] Lkntr/app/ad/biz/videodetail/pausedpage/api/PausedPagePlaybackReportSnapshot;::getAvid[] -> J code=8420032
+[classes25.dex] Lkntr/app/ad/biz/videodetail/pausedpage/api/PausedPagePlaybackReportSnapshot;::getCid[] -> J code=8420056
+[classes25.dex] Lkntr/common/ad/source/KSourceContentWrapper;::getAvid[] -> J code=9385108
+[classes25.dex] Lmc4;::getAvid[] -> J code=2190576
+[classes25.dex] Loji2;::getAvid[] -> J code=5398228
+[classes25.dex] Lqx4;::getAvid[] -> J code=2357696
+[classes25.dex] Lya4;::getAvid[] -> J code=2178204
+[classes26.dex] Lcra2;::getAvid[] -> Ljava/lang/Long; code=0
+[classes26.dex] Lcra2;::getCid[] -> Ljava/lang/Long; code=0
+[classes26.dex] Li8r;::getAvid[] -> Ljava/lang/String; code=2610120
+[classes26.dex] Le7r;::getAvid[] -> Ljava/lang/String; code=2605172
+[classes26.dex] Lhoa2;::getCid[] -> J code=5504328
+[classes26.dex] Liwy2;::getAvid[] -> Ljava/lang/Long; code=5912096
+[classes26.dex] Liwy2;::getCid[] -> Ljava/lang/Long; code=5912128
+[classes26.dex] Lj590;::getAvid[] -> Ljava/lang/Long; code=3644740
+[classes26.dex] Lj590;::getCid[] -> Ljava/lang/Long; code=3644764
+[classes26.dex] Lkntr/app/ad/uikit/components/button/DownloadTarget$Game;::getAvid[] -> Ljava/lang/String; code=6422292
+[classes26.dex] Lkntr/app/ad/uikit/platform/dislike/VideoDislikeRequest;::getAvid[] -> Ljava/lang/Long; code=6552324
+[classes26.dex] Lkntr/app/ad/uikit/platform/download/AdUrlDownloadRequest;::getAvid[] -> Ljava/lang/String; code=6557672
+[classes26.dex] Lkntr/app/ad/uikit/platform/download/DownloadTrigger;::getAvid[] -> Ljava/lang/String; code=6566384
+[classes26.dex] Lkntr/app/ad/uikit/platform/download/GameDownloadAbilityParams;::getAvid[] -> Ljava/lang/String; code=6567656
+[classes26.dex] Lkntr/base/facial/FacialInput;::getBizType[] -> Lkntr/base/facial/FacialBizType; code=9639388
+[classes26.dex] Ltib;::getAvid[] -> Ljava/lang/Long; code=2289852
+[classes26.dex] Ltib;::getCid[] -> Ljava/lang/Long; code=2289884
+[classes26.dex] Lwnv0;::getCurrentIndex[] -> Lkotlinx/coroutines/flow/StateFlow; code=0
+[classes27.dex] Lkntr/app/live/room/lolracerscore/LiveRacerScoreDataModel;::getCid[] -> J code=7345600
+[classes27.dex] Lkntr/app/live/room/lolracerscore/RoomLOLRacerScoreEvent$PostRacerScore;::getCid[] -> J code=7347356
+[classes27.dex] Lkntr/app/live/room/lolracerscore/RoomLOLRacerScoreState$DidPostRacerScore;::getCid[] -> J code=7348784
+[classes27.dex] Lkntr/app/pegasus/inline/nativeplayer/contract/NativeVodAdmissionInput;::getCid[] -> J code=8539744
+[classes27.dex] Lkntr/base/jsb/api/live/LOLRacerDataInfoReq;::getCid[] -> Ljava/lang/String; code=10217676
+[classes27.dex] Lkntr/common/inline/host/NativeInlineUgcSpecInput;::getCid[] -> J code=10232540
+[classes28.dex] Lcom/bapis/bilibili/app/dynamic/v2/AdditionVote2$b;::getBizType[] -> I code=4422792
+[classes28.dex] Lcom/bapis/bilibili/app/dynamic/v2/AdditionVote2;::getBizType[] -> I code=4425264
+[classes28.dex] Lemz1;::getCid[] -> J code=3553884
+[classes28.dex] Lkntr/common/dionysus/vod/common/reporting/ReportMetaInfo;::getAvid[] -> J code=7391344
+[classes28.dex] Lkntr/common/dionysus/vod/common/reporting/ReportMetaInfo;::getCid[] -> J code=7391368
+[classes28.dex] Lkntr/common/inline/playable/api/InlinePlaybackHistoryIdentity;::getCid[] -> J code=7587484
+[classes28.dex] Lkntr/common/inline/playable/api/InlinePlaybackMedia;::getCid[] -> J code=7588572
+[classes29.dex] Lkntr/common/vodpreload/VodPreloadRequest;::getCid[] -> J code=0
+[classes29.dex] Ld5z1;::getCid[] -> J code=4679972
+[classes29.dex] Ldpu2;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/KTranslationBusiness; code=0
+[classes29.dex] Liy22;::getAvid[] -> J code=4729404
+[classes29.dex] Liy22;::getCid[] -> J code=4729448
+[classes29.dex] Lkntr/common/photonic/aphro/ui/preview/chrome/ImagePreviewChromeChannelsImpl;::getCurrentIndex[] -> Lkotlinx/coroutines/flow/StateFlow; code=5797048
+[classes29.dex] Lkntr/common/vodpreload/VodPreloadIdentity$Video;::getCid[] -> Ljava/lang/Long; code=6452208
+[classes29.dex] Lkntr/common/vodpreload/VodPreloadMedia;::getCid[] -> J code=6452928
+[classes29.dex] Lkntr/common/vodpreload/VodPreloadRequestKey;::getCid[] -> J code=6454880
+[classes29.dex] Lkntr/watch/later/watchlater/redux/repository/a$a;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/KTranslationBusiness; code=8056664
+[classes29.dex] Loe23;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/KTranslationBusiness; code=5299436
+[classes29.dex] Ltv/danmaku/bili/appwidget/hotlist/model/HotListWidgetItemModel;::getAvid[] -> J code=8394356
+[classes31.dex] Lcom/bilibili/gripper/api/ad/core/player/AdPlayableParams;::getAvid[] -> J code=3249528
+[classes31.dex] Lcom/bilibili/gripper/api/ad/core/player/AdPlayableParams;::getCid[] -> J code=3249552
+[classes31.dex] Lb54;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1596460
+[classes31.dex] Lbpu2;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=0
+[classes31.dex] Lyin;::getBizType[] -> I code=0
+[classes31.dex] Lcom/bapis/bilibili/app/dynamic/v2/CampusFeedbackInfo$b;::getBizType[] -> I code=3008372
+[classes31.dex] Lcom/bapis/bilibili/app/dynamic/v2/CampusFeedbackInfo;::getBizType[] -> I code=3009188
+[classes31.dex] Lcom/bapis/bilibili/app/dynamic/v2/CardParagraph$b;::getBizType[] -> Lcom/bapis/bilibili/app/dynamic/v2/LinkNodeType; code=3143892
+[classes31.dex] Lcom/bapis/bilibili/app/dynamic/v2/CardParagraph;::getBizType[] -> Lcom/bapis/bilibili/app/dynamic/v2/LinkNodeType; code=3144748
+[classes31.dex] Lcom/bilibili/studio/module/tuwen/model/BcutRequest;::getBizType[] -> I code=3329464
+[classes31.dex] Ltv/danmaku/ijk/media/player/IjkMediaPlayerItem;::getCid[] -> J code=5154280
+[classes31.dex] Ltv/danmaku/biliplayerv2/IPlayerContainer;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=0
+[classes31.dex] Ltv/danmaku/biliplayerv2/PlayerContainer;::getPlayerParams[] -> Ltv/danmaku/biliplayerv2/PlayerParamsV2; code=0
+[classes31.dex] Ldk12;::getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService; code=2499772
+[classes31.dex] Ldk12;::getPlayerParams[] -> Ltv/danmaku/biliplayerv2/PlayerParamsV2; code=2499396
+[classes31.dex] Li7b;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1624144
+[classes31.dex] Ljv80;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1937036
+[classes31.dex] Lm6j;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=1677076
+[classes31.dex] Ltbk2;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=2747272
+[classes31.dex] Ltv/danmaku/bili/splash/ad/model/SplashVideoInfo;::getAvid[] -> J code=3630680
+[classes31.dex] Ltv/danmaku/bili/splash/ad/model/SplashVideoInfo;::getCid[] -> J code=3630704
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/IVideosPlayDirectorService;::getCurrentVideoIndex[] -> I code=0
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/IVideosPlayDirectorService;::getPlayerDataSource[] -> Ltv/danmaku/biliplayerv2/service/PlayerDataSource; code=0
+[classes31.dex] Ltv/danmaku/biliplayerimpl/videodirector/VideosPlayDirectorService;::getCurrentVideoIndex[] -> I code=4849668
+[classes31.dex] Ltv/danmaku/biliplayerimpl/videodirector/VideosPlayDirectorService;::getPlayerDataSource[] -> Ltv/danmaku/biliplayerv2/service/PlayerDataSource; code=4849808
+[classes31.dex] Ltv/danmaku/biliplayerv2/PlayerParamsV2;::getPlayerDataSource[] -> Ltv/danmaku/biliplayerv2/service/PlayerDataSource; code=4859952
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/Video$DanmakuResolveParams;::getAvid[] -> J code=4891260
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/Video$DanmakuResolveParams;::getCid[] -> J code=4891284
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/report/heartbeat/ReportMetaInfo;::getAvid[] -> J code=5042696
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/report/heartbeat/ReportMetaInfo;::getCid[] -> J code=5042720
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/Video;::getCurrentIndex[] -> I code=4893892
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/interact/biz/chronos/chronosrpc/methods/receive/NotifyDanmakuSent$Request;::getCid[] -> Ljava/lang/String; code=4958876
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/interact/biz/model/ChronosThumbnailInfo;::getCid[] -> Ljava/lang/String; code=5004432
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/interact/biz/sender/DanmakuSendRequestV2$Cmd;::getCid[] -> J code=5013384
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/interact/core/sender/DanmakuSendParams;::getAvid[] -> J code=5025976
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/interact/core/sender/DanmakuSendParams;::getCid[] -> J code=5026000
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/resolve/DownloadParams;::getAvid[] -> J code=5048432
+[classes31.dex] Ltv/danmaku/biliplayerv2/service/resolve/DownloadParams;::getCid[] -> J code=5048456
+[classes31.dex] Ltv/danmaku/biliplayerv2/utils/DanmakuSendHelper$DanmakuSendRequestV2$Cmd;::getCid[] -> J code=5055420
+[classes31.dex] Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams$Builder;::getAvid[] -> J code=5457732
+[classes31.dex] Ltv/danmaku/videoplayer/coreV2/transformer/MediaItemParams;::getAvid[] -> J code=5462152
+[classes31.dex] Ltv/danmaku/videoplayer/coreV2/transformer/P2PParams;::getAvid[] -> J code=5464304
+[classes31.dex] Ltv/danmaku/videoplayer/coreV2/transformer/P2PParams;::getCid[] -> J code=5464328
+[classes31.dex] Lubk2;::getResolveParams[] -> Lcom/bilibili/lib/media/resolver2/IResolveParams; code=2746904
+[classes31.dex] Lxoh0;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=2041356
+[classes31.dex] Ly6f0;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=2010716
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/CommonShareCardInfo$b;::getBizType[] -> J code=1043624
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/CommonShareCardInfo;::getBizType[] -> J code=1044596
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/ContentVideoCard$b;::getAvid[] -> J code=1083252
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/ContentVideoCard$b;::getCid[] -> J code=1083288
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/ContentVideoCard;::getAvid[] -> J code=1088012
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/ContentVideoCard;::getCid[] -> J code=1088036
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KContentVideoCard;::getAvid[] -> J code=1784816
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KContentVideoCard;::getCid[] -> J code=1784840
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KMdlDynArchive;::getAvid[] -> J code=2268240
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KMdlDynArchive;::getCid[] -> J code=2268264
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KMdlDynCommon;::getBizType[] -> I code=2281060
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KMdlDynPGC;::getCid[] -> J code=2326952
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KMdlDynUGCSeason;::getAvid[] -> J code=2343756
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/KMdlDynUGCSeason;::getCid[] -> J code=2343780
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynArchive$b;::getAvid[] -> J code=3353796
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynArchive$b;::getCid[] -> J code=3353832
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynArchive;::getAvid[] -> J code=3356388
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynArchive;::getCid[] -> J code=3356412
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCommon$b;::getBizType[] -> I code=3374644
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCommon;::getBizType[] -> I code=3376568
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourBatch$b;::getAvid[] -> J code=3382048
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourBatch$b;::getCid[] -> J code=3382084
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourBatch;::getAvid[] -> J code=3383780
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourBatch;::getCid[] -> J code=3383804
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourSeason$b;::getAvid[] -> J code=3388804
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourSeason$b;::getCid[] -> J code=3388840
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourSeason;::getAvid[] -> J code=3390356
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourSeason;::getCid[] -> J code=3390380
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourUp$b;::getAvid[] -> J code=3394840
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourUp$b;::getCid[] -> J code=3394876
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourUp;::getAvid[] -> J code=3396392
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynCourUp;::getCid[] -> J code=3396416
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynPGC$b;::getCid[] -> J code=3444684
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynPGC;::getCid[] -> J code=3446900
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynUGCSeason$b;::getAvid[] -> J code=3470284
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynUGCSeason$b;::getCid[] -> J code=3470320
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynUGCSeason;::getAvid[] -> J code=3472108
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/MdlDynUGCSeason;::getCid[] -> J code=3472132
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/c0;::getBizType[] -> I code=1565392
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/g9;::getBizType[] -> J code=2623464
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/j2;::getBizType[] -> J code=1757892
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/j6;::getAvid[] -> J code=2285680
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/j6;::getCid[] -> J code=2285704
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/k6;::getAvid[] -> J code=2289380
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/k6;::getCid[] -> J code=2289404
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/l6;::getAvid[] -> J code=2292944
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/l6;::getCid[] -> J code=2292968
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/me;::getCid[] -> J code=3195316
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/u8;::getCid[] -> J code=2593076
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/w1;::getBizType[] -> Lcom/bapis/bilibili/app/dynamic/v2/KLinkNodeType; code=1727408
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/x0;::getBizType[] -> I code=1636112
+[classes32.dex] Lcom/bapis/bilibili/app/dynamic/v2/z8;::getCid[] -> J code=2607692
+[classes33.dex] Lbom1;::getBizType[] -> J code=0
+[classes33.dex] Lcom/bilibili/bililive/blps/core/business/worker/AbsBusinessWorker;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3858100
+[classes33.dex] Lrq9;::getBizType[] -> Lcom/bapis/bilibili/app/im/v1/AppointmentNotifyBizType; code=0
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/AppointmentNotifyModule$b;::getBizType[] -> Lcom/bapis/bilibili/app/im/v1/AppointmentNotifyBizType; code=1232028
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/AppointmentNotifyModule;::getBizType[] -> Lcom/bapis/bilibili/app/im/v1/AppointmentNotifyBizType; code=1236280
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/KAppointmentNotifyModule;::getBizType[] -> Lcom/bapis/bilibili/app/im/v1/KAppointmentNotifyBizType; code=1414804
+[classes33.dex] Lvuy1;::getAvid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/PastWorksItem$b;::getAvid[] -> J code=1967308
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/PastWorksItem;::getAvid[] -> J code=1968628
+[classes33.dex] Lxhw2;::getAvid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/UGCVideoId$b;::getAvid[] -> J code=2172896
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/UGCVideoId;::getAvid[] -> J code=2173800
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/p4;::getAvid[] -> J code=1794284
+[classes33.dex] Lcom/bapis/bilibili/app/im/v1/r2;::getAvid[] -> J code=1636424
+[classes33.dex] Lemo;::getCid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/CardUGC$b;::getCid[] -> J code=2455856
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/CardUGC;::getCid[] -> J code=2457620
+[classes33.dex] Lqh70;::getAvid[] -> Ljava/lang/String; code=0
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/DefaultWordsReq$b;::getAvid[] -> Ljava/lang/String; code=2508984
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/DefaultWordsReq;::getAvid[] -> Ljava/lang/String; code=2510676
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/KDefaultWordsReq;::getAvid[] -> Ljava/lang/String; code=2602552
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/KMediaTabReq;::getBizType[] -> J code=2654820
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaDetailReq$b;::getBizType[] -> J code=2737116
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaDetailReq;::getBizType[] -> J code=2738048
+[classes33.dex] Lsvm1;::getBizType[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaRelationReq$b;::getBizType[] -> J code=2751412
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaRelationReq;::getBizType[] -> J code=2752472
+[classes33.dex] Lgzm1;::getBizType[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaTabReq$c;::getBizType[] -> J code=2758196
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaTabReq;::getBizType[] -> J code=2759660
+[classes33.dex] Lqzm1;::getBizType[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaVideoReq$b;::getBizType[] -> J code=2764416
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/MediaVideoReq;::getBizType[] -> J code=2765548
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/c0;::getBizType[] -> J code=2637684
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/g0;::getBizType[] -> J code=2651172
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/h0;::getBizType[] -> J code=2658040
+[classes33.dex] Lcom/bapis/bilibili/app/interfaces/v1/i;::getCid[] -> J code=2564456
+[classes33.dex] Lps9;::getCid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/mine/v1/Arc$b;::getCid[] -> J code=3444100
+[classes33.dex] Lcom/bapis/bilibili/app/mine/v1/Arc;::getCid[] -> J code=3446128
+[classes33.dex] Lcom/bapis/bilibili/app/mine/v1/c;::getCid[] -> J code=3484096
+[classes33.dex] Lq303;::getAvid[] -> J code=0
+[classes33.dex] Lq303;::getBizType[] -> Lcom/bapis/bilibili/app/overseas/ad/v1/BizType; code=0
+[classes33.dex] Lq303;::getCid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/overseas/ad/v1/VideoAttr$b;::getAvid[] -> J code=3583824
+[classes33.dex] Lcom/bapis/bilibili/app/overseas/ad/v1/VideoAttr$b;::getBizType[] -> Lcom/bapis/bilibili/app/overseas/ad/v1/BizType; code=3582832
+[classes33.dex] Lcom/bapis/bilibili/app/overseas/ad/v1/VideoAttr$b;::getCid[] -> J code=3583896
+[classes33.dex] Lcom/bapis/bilibili/app/overseas/ad/v1/VideoAttr;::getAvid[] -> J code=3585144
+[classes33.dex] Lcom/bapis/bilibili/app/overseas/ad/v1/VideoAttr;::getBizType[] -> Lcom/bapis/bilibili/app/overseas/ad/v1/BizType; code=3584228
+[classes33.dex] Lcom/bapis/bilibili/app/overseas/ad/v1/VideoAttr;::getCid[] -> J code=3585192
+[classes33.dex] Le022;::getCid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/playeronline/v1/PlayerOnlineReq$b;::getCid[] -> J code=3699344
+[classes33.dex] Lcom/bapis/bilibili/app/playeronline/v1/PlayerOnlineReq;::getCid[] -> J code=3700304
+[classes33.dex] Lcom/bapis/bilibili/app/playeronline/v1/c;::getCid[] -> J code=3688976
+[classes33.dex] Lcom/bapis/bilibili/app/playerunite/v1/KPlayHalfChannelsReq;::getCid[] -> J code=3771516
+[classes33.dex] Lcom/bapis/bilibili/app/playerunite/v1/KPlayQnEventReq;::getCid[] -> J code=3774336
+[classes33.dex] Lcu02;::getCid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/playerunite/v1/PlayHalfChannelsReq$b;::getCid[] -> J code=3803372
+[classes33.dex] Lcom/bapis/bilibili/app/playerunite/v1/PlayHalfChannelsReq;::getCid[] -> J code=3804944
+[classes33.dex] Lzv02;::getCid[] -> J code=0
+[classes33.dex] Lcom/bapis/bilibili/app/playerunite/v1/PlayQnEventReq$b;::getCid[] -> J code=3808224
+[classes33.dex] Lcom/bapis/bilibili/app/playerunite/v1/PlayQnEventReq;::getCid[] -> J code=3809716
+[classes33.dex] Lcom/bilibili/bililive/blps/core/business/AbsLiveBusinessDispatcher;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=0
+[classes33.dex] Lcom/bilibili/bililive/blps/core/business/player/AbsLivePlayer;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3843536
+[classes33.dex] Lcom/bilibili/bililive/blps/core/business/player/container/LivePlayerBundleProvider;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3850416
+[classes33.dex] Lcom/bilibili/bililive/blps/core/business/player/container/LivePlayerContainerFragment;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3853584
+[classes33.dex] Lcom/bilibili/bililive/blps/core/business/service/ILiveMediaResourceResolverService;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=0
+[classes33.dex] Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams;::getAvid[] -> J code=3889212
+[classes33.dex] Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams;::getCid[] -> J code=3889256
+[classes33.dex] Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParamsHolder;::getAvid[] -> J code=3888528
+[classes33.dex] Lcom/bilibili/bililive/support/container/LiveNormPlayerFragment;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=3918836
+[classes33.dex] Lcx41;::getPlayerParams[] -> Lcom/bilibili/bililive/blps/playerwrapper/context/PlayerParams; code=1165272
+[classes34.dex] Land2;::getCid[] -> J code=0
+[classes34.dex] Lbhs;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/KPlayURLReq;::getCid[] -> J code=1355884
+[classes34.dex] Ls512;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/PlayURLReq$b;::getCid[] -> J code=1479784
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/PlayURLReq;::getCid[] -> J code=1481016
+[classes34.dex] Lu612;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/PlayViewReq$b;::getCid[] -> J code=1490900
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/PlayViewReq;::getCid[] -> J code=1492336
+[classes34.dex] Lmj42;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/ProjectReq$b;::getCid[] -> J code=1497608
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/ProjectReq;::getCid[] -> J code=1498896
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/c0;::getCid[] -> J code=1362544
+[classes34.dex] Lcom/bapis/bilibili/app/playurl/v1/e0;::getCid[] -> J code=1366460
+[classes34.dex] Lcom/bapis/bilibili/app/search/v2/SearchDelFollowRequest$b;::getCid[] -> J code=1784120
+[classes34.dex] Lcom/bapis/bilibili/app/search/v2/SearchDelFollowRequest;::getCid[] -> J code=1785092
+[classes34.dex] Lu0e2;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/search/v2/SearchFollowRequest$b;::getCid[] -> J code=1798860
+[classes34.dex] Lcom/bapis/bilibili/app/search/v2/SearchFollowRequest;::getCid[] -> J code=1799832
+[classes34.dex] Lcom/bapis/bilibili/app/search/v2/l;::getCid[] -> J code=1733280
+[classes34.dex] Lcom/bapis/bilibili/app/search/v2/q;::getCid[] -> J code=1740736
+[classes34.dex] Le8z0;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/show/rank/v1/Item$b;::getCid[] -> J code=2074216
+[classes34.dex] Lcom/bapis/bilibili/app/show/rank/v1/Item;::getCid[] -> J code=2076508
+[classes34.dex] Lcom/bapis/bilibili/app/show/rank/v1/KItem;::getCid[] -> J code=2086944
+[classes34.dex] Lp3;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/story/v1/AIAudioReq$b;::getCid[] -> J code=2125832
+[classes34.dex] Lcom/bapis/bilibili/app/story/v1/AIAudioReq;::getCid[] -> J code=2126804
+[classes34.dex] Lcom/bapis/bilibili/app/story/v1/a;::getCid[] -> J code=2154744
+[classes34.dex] Lcom/bapis/bilibili/app/translation/v1/KTranslationSimpleReq;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/KTranslationBusiness; code=2654116
+[classes34.dex] Loru2;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=0
+[classes34.dex] Lcom/bapis/bilibili/app/translation/v1/TranslationSimpleReq$b;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=2668504
+[classes34.dex] Lcom/bapis/bilibili/app/translation/v1/TranslationSimpleReq;::getBizType[] -> Lcom/bapis/bilibili/app/translation/v1/TranslationBusiness; code=2670388
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ClickPlayerCardReq$b;::getCid[] -> J code=2789084
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ClickPlayerCardReq;::getCid[] -> J code=2790144
+[classes34.dex] Ll9d0;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/Episode$b;::getCid[] -> J code=2877876
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/Episode;::getCid[] -> J code=2879952
+[classes34.dex] Lj7e0;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ExposePlayerCardReq$b;::getCid[] -> J code=2884544
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ExposePlayerCardReq;::getCid[] -> J code=2885604
+[classes34.dex] Lw5q0;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/History$b;::getCid[] -> J code=2915560
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/History;::getCid[] -> J code=2916504
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/KEpisode;::getCid[] -> J code=3049824
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/KViewTagReq;::getCid[] -> J code=3391244
+[classes34.dex] Leyr1;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/Node$b;::getCid[] -> J code=3441640
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/Node;::getCid[] -> J code=3442644
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/y4;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/BizType; code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/OperationCardNew$b;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/BizType; code=3456404
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/OperationCardNew;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/BizType; code=3459736
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/z4;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/BizType; code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/OperationCardV2$b;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/BizType; code=3464552
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/OperationCardV2;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/BizType; code=3470632
+[classes34.dex] Los02;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/PlayAv$b;::getCid[] -> J code=3489144
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/PlayAv;::getCid[] -> J code=3490076
+[classes34.dex] Lzl82;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/Relate$b;::getCid[] -> J code=3570760
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/Relate;::getCid[] -> J code=3578816
+[classes34.dex] Lg0g2;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/SeasonActivityRecordReq$b;::getCid[] -> J code=3615128
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/SeasonActivityRecordReq;::getCid[] -> J code=3616376
+[classes34.dex] Lp1g2;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/SeasonPlayer$b;::getCid[] -> J code=3618512
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/SeasonPlayer;::getCid[] -> J code=3619564
+[classes34.dex] Lu2g2;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/SeasonWidgetExposeReq$b;::getCid[] -> J code=3629968
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/SeasonWidgetExposeReq;::getCid[] -> J code=3631076
+[classes34.dex] Ll6i2;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ShortFormVideoDownloadReq$b;::getCid[] -> J code=3643636
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ShortFormVideoDownloadReq;::getCid[] -> J code=3645068
+[classes34.dex] Lsd13;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ViewMaterialReq$b;::getCid[] -> J code=3758144
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ViewMaterialReq;::getCid[] -> J code=3759136
+[classes34.dex] Lnf13;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ViewProgressReq$b;::getCid[] -> J code=3782104
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ViewProgressReq;::getCid[] -> J code=3783256
+[classes34.dex] Lfi13;::getCid[] -> J code=0
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ViewTagReq$b;::getCid[] -> J code=3843972
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/ViewTagReq;::getCid[] -> J code=3845476
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/b1;::getCid[] -> J code=3070504
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/c0;::getCid[] -> J code=2997876
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/c2;::getCid[] -> J code=3143432
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/i3;::getCid[] -> J code=3220344
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/j3;::getCid[] -> J code=3222012
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/o3;::getCid[] -> J code=3230312
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/q3;::getCid[] -> J code=3238136
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/r4;::getCid[] -> J code=3304836
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/s1;::getCid[] -> J code=3107716
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/t4;::getCid[] -> J code=3341808
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/v0;::getCid[] -> J code=3052276
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/x1;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/KBizType; code=3121544
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/x2;::getCid[] -> J code=3201320
+[classes34.dex] Lcom/bapis/bilibili/app/view/v1/y1;::getBizType[] -> Lcom/bapis/bilibili/app/view/v1/KBizType; code=3131792
+[classes34.dex] Lcom/bilibili/story/StoryCartBean;::getCid[] -> Ljava/lang/String; code=3904992
+[classes34.dex] Li872;::getCid[] -> J code=1123420
+[classes35.dex] Lbh82;::getCid[] -> J code=0
+[classes35.dex] Lc0y1;::getCid[] -> J code=0
+[classes35.dex] Lcbj0;::getCid[] -> J code=0
+[classes35.dex] Lu5q0;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/HistoryNode$b;::getCid[] -> J code=1429368
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/HistoryNode;::getCid[] -> J code=1430372
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/KUgcEpisode;::getBizType[] -> Lcom/bapis/bilibili/playershared/KBizType; code=1966176
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/KUgcEpisode;::getCid[] -> J code=1966940
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/KViewEpisode;::getCid[] -> J code=2020552
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/Page$b;::getCid[] -> J code=2187636
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/Page;::getCid[] -> J code=2188892
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/RelateAVCard$b;::getCid[] -> J code=2350460
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/RelateAVCard;::getCid[] -> J code=2351796
+[classes35.dex] Lmqk2;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/StarRail$b;::getCid[] -> J code=2520960
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/StarRail;::getCid[] -> J code=2522300
+[classes35.dex] Lztw2;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=0
+[classes35.dex] Lztw2;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/UgcEpisode$b;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=2567700
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/UgcEpisode$b;::getCid[] -> J code=2568140
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/UgcEpisode;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=2569336
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/UgcEpisode;::getCid[] -> J code=2570020
+[classes35.dex] Lua13;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/ViewEpisode$b;::getCid[] -> J code=2670700
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/ViewEpisode;::getCid[] -> J code=2674588
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/d0;::getCid[] -> J code=1546624
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/g3;::getCid[] -> J code=1935044
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/j2;::getCid[] -> J code=1820604
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/common/z0;::getCid[] -> J code=1724308
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/pugvanymodel/KVideoEpisode;::getCid[] -> J code=2878544
+[classes35.dex] Ljb03;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/pugvanymodel/VideoEpisode$b;::getCid[] -> J code=2945788
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/pugvanymodel/VideoEpisode;::getCid[] -> J code=2947748
+[classes35.dex] Lqs9;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/Arc$b;::getCid[] -> J code=3054804
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/Arc;::getCid[] -> J code=3063428
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/FragmentArc$b;::getCid[] -> J code=3151920
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/FragmentArc;::getCid[] -> J code=3152852
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/KPlayPauseReq;::getCid[] -> J code=3287984
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/KViewProgressReq;::getCid[] -> J code=3404272
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/v1;::getBizType[] -> Lcom/bapis/bilibili/app/viewunite/v1/BizType; code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/OperationCard$b;::getBizType[] -> Lcom/bapis/bilibili/app/viewunite/v1/BizType; code=3429004
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/OperationCard;::getBizType[] -> Lcom/bapis/bilibili/app/viewunite/v1/BizType; code=3435380
+[classes35.dex] Lxv02;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/PlayPauseReq$b;::getCid[] -> J code=3470832
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/PlayPauseReq;::getCid[] -> J code=3472464
+[classes35.dex] Lur03;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/VideoPlayData$b;::getCid[] -> J code=3595312
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/VideoPlayData;::getCid[] -> J code=3596416
+[classes35.dex] Lz813;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/ViewBase$b;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=3609412
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/ViewBase;::getBizType[] -> Lcom/bapis/bilibili/playershared/BizType; code=3610440
+[classes35.dex] Llf13;::getCid[] -> J code=0
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/ViewProgressReq$b;::getCid[] -> J code=3635052
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/ViewProgressReq;::getCid[] -> J code=3636816
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/a0;::getCid[] -> J code=3230992
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/d;::getCid[] -> J code=3174460
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/h0;::getBizType[] -> Lcom/bapis/bilibili/app/viewunite/v1/KBizType; code=3260480
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/p1;::getCid[] -> J code=3368584
+[classes35.dex] Lcom/bapis/bilibili/app/viewunite/v1/r1;::getBizType[] -> Lcom/bapis/bilibili/playershared/KBizType; code=3376036
+[classes36.dex] Lm6q0;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/main/HistoryReportEvent$b;::getCid[] -> J code=1559372
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/main/HistoryReportEvent;::getCid[] -> J code=1561008
+[classes36.dex] Lxdd0;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/EsportsNotify$b;::getCid[] -> J code=1715504
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/EsportsNotify;::getCid[] -> J code=1716408
+[classes36.dex] Ldqb1;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/LiveRedPacketReply$b;::getCid[] -> J code=1723356
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/LiveRedPacketReply;::getCid[] -> J code=1724468
+[classes36.dex] Lrwf1;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/LiveStatusNotify$b;::getCid[] -> J code=1727900
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/LiveStatusNotify;::getCid[] -> J code=1728904
+[classes36.dex] Lfj42;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/ProjReply$b;::getCid[] -> J code=1749184
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/ProjReply;::getCid[] -> J code=1750516
+[classes36.dex] Le5q2;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/TVAssistantCommand$b;::getCid[] -> J code=1756472
+[classes36.dex] Lcom/bapis/bilibili/broadcast/message/tv/TVAssistantCommand;::getCid[] -> J code=1758132
+[classes36.dex] Lr612;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/cheese/gateway/player/v1/PlayViewReq$b;::getCid[] -> J code=1876404
+[classes36.dex] Lcom/bapis/bilibili/cheese/gateway/player/v1/PlayViewReq;::getCid[] -> J code=1877868
+[classes36.dex] Lkj42;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/cheese/gateway/player/v1/ProjectReq$b;::getCid[] -> J code=1883428
+[classes36.dex] Lcom/bapis/bilibili/cheese/gateway/player/v1/ProjectReq;::getCid[] -> J code=1884784
+[classes36.dex] Lcom/bapis/bilibili/community/interfacess/watch/v1/KCalendarCard;::getBizType[] -> Lcom/bapis/bilibili/community/interfacess/watch/v1/KWatchBizType; code=3154808
+[classes36.dex] Lcom/bapis/bilibili/community/interfacess/watch/v1/i;::getBizType[] -> Lcom/bapis/bilibili/community/interfacess/watch/v1/KWatchBizType; code=3171328
+[classes36.dex] Lcom/bapis/bilibili/community/interfacess/watch/v1/p;::getBizType[] -> Lcom/bapis/bilibili/community/interfacess/watch/v1/KWatchBizType; code=3180240
+[classes36.dex] Lrbg0;::getAvid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/community/service/cert/v1/FieldCertPopActionReq$b;::getAvid[] -> J code=3211804
+[classes36.dex] Lcom/bapis/bilibili/community/service/cert/v1/FieldCertPopActionReq;::getAvid[] -> J code=3212776
+[classes36.dex] Lsbg0;::getAvid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/community/service/cert/v1/FieldCertPopRecordReq$b;::getAvid[] -> J code=3214676
+[classes36.dex] Lcom/bapis/bilibili/community/service/cert/v1/FieldCertPopRecordReq;::getAvid[] -> J code=3215580
+[classes36.dex] Lcom/bapis/bilibili/community/service/cert/v1/KFieldCertPopRecordReq;::getAvid[] -> J code=3224036
+[classes36.dex] Lcom/bapis/bilibili/community/service/cert/v1/a;::getAvid[] -> J code=3222704
+[classes36.dex] Lkg90;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/DmMaskWallBizType; code=0
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/DmMaskWall$b;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/DmMaskWallBizType; code=3327348
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/DmMaskWall;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/DmMaskWallBizType; code=3331684
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/KDmMaskWall;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/KDmMaskWallBizType; code=3506412
+[classes36.dex] Lqh32;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/PostPanelBizType; code=0
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/PostPanel$b;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/PostPanelBizType; code=3676476
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/PostPanel;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/PostPanelBizType; code=3684008
+[classes36.dex] Lth32;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/PostPanelBizType; code=0
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/PostPanelV2$b;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/PostPanelBizType; code=3678180
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/PostPanelV2;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/PostPanelBizType; code=3680292
+[classes36.dex] Lei03;::getCid[] -> J code=0
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/VideoMask$b;::getCid[] -> J code=3728560
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/VideoMask;::getCid[] -> J code=3729620
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/k1;::getCid[] -> J code=3626732
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/y0;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/KPostPanelBizType; code=3582936
+[classes36.dex] Lcom/bapis/bilibili/community/service/dm/v1/z0;::getBizType[] -> Lcom/bapis/bilibili/community/service/dm/v1/KPostPanelBizType; code=3581504
+[classes37.dex] Lcnt2;::getCid[] -> J code=0
+[classes37.dex] Ll230;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/ContentVideo$b;::getCid[] -> J code=1204360
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/ContentVideo;::getCid[] -> J code=1205372
+[classes37.dex] Ljta0;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/DynVideoEditor$b;::getCid[] -> J code=1301772
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/DynVideoEditor;::getCid[] -> J code=1304596
+[classes37.dex] Llta0;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/DynVideoMultiP$b;::getCid[] -> J code=1315200
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/DynVideoMultiP;::getCid[] -> J code=1316296
+[classes37.dex] Llsi2;::getBizType[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/Sketch$b;::getBizType[] -> J code=1826784
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/Sketch;::getBizType[] -> J code=1828016
+[classes37.dex] Ljit2;::getBizType[] -> Lcom/bapis/bilibili/dynamic/common/OpusBizType; code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/TopContent$b;::getBizType[] -> Lcom/bapis/bilibili/dynamic/common/OpusBizType; code=1836268
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/TopContent;::getBizType[] -> Lcom/bapis/bilibili/dynamic/common/OpusBizType; code=1836948
+[classes37.dex] Ldnt2;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/TopVideoInfo$b;::getCid[] -> J code=1839440
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/TopVideoInfo;::getCid[] -> J code=1840524
+[classes37.dex] Ly013;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/VideoShareInfo$b;::getCid[] -> J code=1867172
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/VideoShareInfo;::getCid[] -> J code=1868104
+[classes37.dex] Lj413;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/VideoTs$b;::getCid[] -> J code=1869804
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/VideoTs;::getCid[] -> J code=1871128
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/f0;::getCid[] -> J code=1460076
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/h0;::getCid[] -> J code=1465188
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/n;::getCid[] -> J code=1389112
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/o1;::getBizType[] -> J code=1616704
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/p1;::getBizType[] -> Lcom/bapis/bilibili/dynamic/common/KOpusBizType; code=1624656
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/q1;::getCid[] -> J code=1626208
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/y1;::getCid[] -> J code=1652948
+[classes37.dex] Lcom/bapis/bilibili/dynamic/common/z1;::getCid[] -> J code=1655100
+[classes37.dex] Li8a;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/ArticleRecommendsPlusReq$b;::getCid[] -> J code=1942764
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/ArticleRecommendsPlusReq;::getCid[] -> J code=1943896
+[classes37.dex] Lk8a;::getCid[] -> J code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/ArticleRecommendsReq$b;::getCid[] -> J code=1947840
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/ArticleRecommendsReq;::getCid[] -> J code=1948972
+[classes37.dex] Lkya0;::getBizType['I'] -> Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/DynamicButtonClickBizType; code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/DynamicButtonClickReq$c;::getBizType['I'] -> Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/DynamicButtonClickBizType; code=2056860
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/DynamicButtonClickReq;::getBizType['I'] -> Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/DynamicButtonClickBizType; code=2057376
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/KArticleRecommendsPlusReq;::getCid[] -> J code=2183004
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/KArticleRecommendsReq;::getCid[] -> J code=2186064
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/KDynamicButtonClickReq;::getBizType[] -> Ljava/util/List; code=2245880
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/TopVideoInfo$b;::getCid[] -> J code=2625064
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/TopVideoInfo;::getCid[] -> J code=2626148
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/feed/v1/w2;::getCid[] -> J code=2458700
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/vote/v1/KVoteInfo;::getBizType[] -> I code=2652828
+[classes37.dex] Lo123;::getBizType[] -> I code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/vote/v1/VoteBizInfo$b;::getBizType[] -> I code=2664392
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/vote/v1/VoteBizInfo;::getBizType[] -> I code=2665172
+[classes37.dex] Lv323;::getBizType[] -> I code=0
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/vote/v1/VoteInfo$b;::getBizType[] -> I code=2669288
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/vote/v1/VoteInfo;::getBizType[] -> I code=2671264
+[classes37.dex] Lcom/bapis/bilibili/dynamic/interfaces/vote/v1/b;::getBizType[] -> I code=2647984
+[classes37.dex] Ln8y;::getBizType[] -> Ljava/lang/String; code=0
+[classes37.dex] Lcom/bapis/bilibili/im/gateway/interfaces/v1/CommonMsgCard$b;::getBizType[] -> Ljava/lang/String; code=3189292
+[classes37.dex] Lcom/bapis/bilibili/im/gateway/interfaces/v1/CommonMsgCard;::getBizType[] -> Ljava/lang/String; code=3190940
+[classes37.dex] Lcom/bapis/bilibili/im/gateway/interfaces/v1/KCommonMsgCard;::getBizType[] -> Ljava/lang/String; code=3236592
+[classes37.dex] Lz1h2;::getBizType[] -> Ljava/lang/String; code=0
+[classes37.dex] Lcom/bapis/bilibili/im/gateway/interfaces/v1/SetMsgFeedNoticeReq$b;::getBizType[] -> Ljava/lang/String; code=3478960
+[classes37.dex] Lcom/bapis/bilibili/im/gateway/interfaces/v1/SetMsgFeedNoticeReq;::getBizType[] -> Ljava/lang/String; code=3480128
+[classes37.dex] Lcom/bapis/bilibili/im/gateway/interfaces/v1/s0;::getBizType[] -> Ljava/lang/String; code=3357404
+[classes37.dex] Lcom/bilibili/bililive/extension/api/home/data/LiveBannerHolderData;::getBizType[] -> Lcom/bilibili/bililive/extension/api/home/data/BizType; code=0
+[classes37.dex] Lcom/bilibili/bplus/followingcard/api/entity/publish/ShareSketch;::getBizType[] -> Ljava/lang/String; code=3891456
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/KSubjectDescriptionReply$KInputConfig$KGradePanel$KCidGradeGroup;::getCid[] -> J code=3614476
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/KSubjectDescriptionReq;::getPlayerParams[] -> Lcom/bapis/bilibili/main/community/reply/v2/d; code=3625812
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/SubjectDescriptionReply$InputConfig$GradePanel$b;::getCid[] -> J code=0
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/SubjectDescriptionReply$InputConfig$GradePanel$CidGradeGroup$a;::getCid[] -> J code=3666272
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/SubjectDescriptionReply$InputConfig$GradePanel$CidGradeGroup;::getCid[] -> J code=3667396
+[classes38.dex] Lx9p2;::getPlayerParams[] -> Lcom/bapis/bilibili/main/community/reply/v2/PlayerParams; code=0
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/SubjectDescriptionReq$b;::getPlayerParams[] -> Lcom/bapis/bilibili/main/community/reply/v2/PlayerParams; code=3685380
+[classes38.dex] Lcom/bapis/bilibili/main/community/reply/v2/SubjectDescriptionReq;::getPlayerParams[] -> Lcom/bapis/bilibili/main/community/reply/v2/PlayerParams; code=3685916
+[classes38.dex] Lsz3;::getBizType[] -> Lcom/bilibili/pegasus/BizType; code=1258568
+lines: 1079

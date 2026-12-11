@@ -1,0 +1,27 @@
+[classes10.dex] Lcom/bilibili/lib/media/resolver2/IResolveParams; extends Ljava/lang/Object; ifaces=['Landroid/os/Parcelable;']
+    getCodecType-eY-7Wcs[] -> I
+    getDomainParams[] -> I
+    getFormat[] -> I
+    getFrom[] -> Ljava/lang/String;
+    getId[] -> Ljava/lang/String;
+[classes31.dex] Ltv/danmaku/biliplayerv2/IPlayerContainer; extends Ljava/lang/Object; ifaces=[]
+    getActivityStateService[] -> Ltv/danmaku/biliplayerv2/service/IActivityStateService;
+    getControlContainerService[] -> Ltv/danmaku/biliplayerv2/service/IControlContainerService;
+    getFunctionWidgetService[] -> Ltv/danmaku/biliplayerv2/service/AbsFunctionWidgetService;
+    getHeartbeatService[] -> Ltfs0;
+    getInteractLayerService[] -> Ltv/danmaku/biliplayerv2/service/interact/biz/IInteractLayerService;
+    getPlayDirectorServiceV3[] -> Ltv/danmaku/biliplayerv2/service/c;
+    getPlayerCoreService[] -> Ltv/danmaku/biliplayerv2/service/IPlayerCoreService;
+    getPlayerProfiler[] -> Ld222;
+    getPlayerServiceManager[] -> Ltv/danmaku/biliplayerv2/service/IPlayerServiceManager;
+    getPlayerSettingService[] -> Ltv/danmaku/biliplayerv2/service/setting/IPlayerSettingService;
+    getRenderContainerService[] -> Ltv/danmaku/biliplayerv2/service/IRenderContainerService;
+    getReporterService[] -> Ltv/danmaku/biliplayerv2/service/report/IReporterService;
+    getToastService[] -> Ltv/danmaku/biliplayerv2/service/IToastService;
+    getVideoPlayDirectorService[] -> Ltv/danmaku/biliplayerv2/service/IVideosPlayDirectorService;
+[classes31.dex] Ltv/danmaku/biliplayerv2/PlayerParamsV2; extends Ljava/lang/Object; ifaces=[]
+    getConfig[] -> Ltv/danmaku/biliplayerv2/PlayerConfiguration;
+    getPlayerCoreServiceDecorator[] -> Lkotlin/jvm/functions/Function1;
+    getPlayerDataSource[] -> Ltv/danmaku/biliplayerv2/service/PlayerDataSource;
+    getSharingBundle[] -> Ltv/danmaku/biliplayerv2/PlayerSharingBundle;
+    getVideoRenderLayerFactory[] -> Ltv/danmaku/render/core/VideoRenderLayerFactory;
