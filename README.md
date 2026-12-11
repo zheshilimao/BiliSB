@@ -1,4 +1,6 @@
 ![Xposed](https://img.shields.io/badge/Xposed%2FLSPosed-module-blue.svg)
+[![GitHub Downloads](https://img.shields.io/github/downloads/zheshilimao/BiliSB/total?label=GitHub%20Releases&logo=Android&style=flat&labelColor=F48FB1&logoColor=ffffff)](https://github.com/zheshilimao/BiliSB/releases)
+[![License](https://img.shields.io/github/license/zheshilimao/BiliSB?label=license&color=2ea043)](https://github.com/zheshilimao/BiliSB/blob/main/LICENSE)
 
 ## B站空降助手
 
@@ -67,3 +69,7 @@
 - 本模块基于 Xposed 框架开发，会修改应用行为，可能导致应用异常或数据损失。
 - 使用本模块可能违反哔哩哔哩用户服务协议，请自行确认使用场景合法合规，并自行承担账号与设备风险。
 - 不保证功能效果，不对任何直接或间接损失负责。
+
+## 许可证
+
+本项目基于 [GPL-3.0](LICENSE) 协议开源，衍生作品需以相同协议发布并保留版权声明。
