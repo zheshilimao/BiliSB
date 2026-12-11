@@ -13,7 +13,7 @@ object SbApi {
 
     private val headers = mapOf(
         "accept" to "application/json",
-        "origin" to "bilibilizq",
+        "origin" to "BiliSB",
     )
 
     /** One skippable segment. */

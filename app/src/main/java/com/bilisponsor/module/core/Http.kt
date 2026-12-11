@@ -80,7 +80,7 @@ object Http {
                 readTimeout = timeoutMs
                 instanceFollowRedirects = true
                 setRequestProperty("accept", "application/json")
-                setRequestProperty("origin", "bilibilizq")
+                setRequestProperty("origin", "BiliSB")
             }
             val code = connection.responseCode
             runCatching { connection.inputStream?.close() }
