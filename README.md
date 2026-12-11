@@ -18,6 +18,14 @@
 
 **设置入口**：哔哩哔哩「我的 - 设置 - 空降助手」，无桌面图标。
 
+## 功能预览
+
+设置入口、模块设置页与「模块信息」二级页的交互预览：
+
+[点击查看设置页预览](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.zheshilimao.biliSB.lsposed/main/docs/preview/settings.html)
+
+> 预览为 HTML 交互原型，非实机截图，支持深浅色切换。
+
 ## 下载
 
 - [发布页 / GitHub Releases](https://github.com/Xposed-Modules-Repo/io.github.zheshilimao.biliSB.lsposed/releases)

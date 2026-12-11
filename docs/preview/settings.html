@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空降助手 · 设置页预览</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #18191c;
+    --sub: #9499a0;
+    --line: #eef0f3;
+    --accent: #fb7299;
+    --page: #f4f5f7;
+    --switch-off: #e3e5e8;
+    --card: #ffffff;
+    --field: #f1f2f4;
+    --scrim: rgba(0, 0, 0, .45);
+    --chevron: #c4c8ce;
+    --stage-text: #6b7280;
+    --stage: #eceef1;
+  }
+
+  [data-theme="dark"] {
+    --bg: #121212;
+    --fg: #e8e8e8;
+    --sub: #8b8b8b;
+    --line: #232323;
+    --page: #0c0c0c;
+    --switch-off: #3a3a3a;
+    --card: #1e1e1e;
+    --field: #2a2a2a;
+    --scrim: rgba(0, 0, 0, .62);
+    --chevron: #5b5f66;
+    --stage-text: #8b93a1;
+    --stage: #17181a;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: var(--stage);
+    color: var(--fg);
+    font-family: "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .toolbar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    color: var(--stage-text);
+    font-size: 13px;
+    letter-spacing: .2px;
+  }
+
+  .toolbar .brand { font-weight: 600; }
+  .toolbar .tools { display: flex; gap: 8px; }
+
+  .toolbar button {
+    font: inherit;
+    color: var(--stage-text);
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 5px 14px;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover { color: var(--fg); }
+
+  .stage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 8px 24px 56px;
+  }
+
+  .slot { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+
+  .caption {
+    font-size: 12px;
+    color: var(--stage-text);
+    letter-spacing: .3px;
+  }
+
+  /* ---- phone ---- */
+
+  .device {
+    width: 390px;
+    height: 800px;
+    padding: 10px;
+    border-radius: 44px;
+    background: #0b0b0c;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .28), inset 0 0 0 1px rgba(255, 255, 255, .06);
+    position: relative;
+  }
+
+  .device::after {
+    content: "";
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 96px;
+    height: 22px;
+    border-radius: 999px;
+    background: #0b0b0c;
+    z-index: 30;
+  }
+
+  .screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 34px;
+    overflow: hidden;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---- app bar ---- */
+
+  .appbar {
+    flex: none;
+    height: 48px;
+    margin-top: 26px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 8px 0 10px;
+    border-bottom: 1px solid transparent;
+    background: var(--bg);
+  }
+
+  .appbar .back {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    color: var(--fg);
+    border: 0;
+    background: none;
+    cursor: pointer;
+    border-radius: 50%;
+  }
+
+  .appbar .back:active { background: var(--field); }
+  .appbar .name { font-size: 17px; font-weight: 600; }
+
+  .content {
+    flex: 1;
+    overflow-y: auto;
+    scrollbar-width: none;
+    padding-bottom: 40px;
+  }
+
+  .content::-webkit-scrollbar { display: none; }
+
+  /* ---- preference rows ---- */
+
+  .sect { margin-top: 8px; }
+
+  .sect-title {
+    padding: 14px 16px 6px;
+    font-size: 13px;
+    color: var(--sub);
+    letter-spacing: .2px;
+  }
+
+  .group { background: var(--card); }
+
+  .row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background .12s;
+  }
+
+  .row.static { cursor: default; }
+  .row:not(.static):active { background: var(--field); }
+
+  .row + .row::before {
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 0;
+    top: 0;
+    height: 1px;
+    background: var(--line);
+  }
+
+  .row .txt { flex: 1; min-width: 0; }
+
+  .row .title {
+    font-size: 15px;
+    line-height: 20px;
+    color: var(--fg);
+  }
+
+  .row .summary {
+    margin-top: 3px;
+    font-size: 12px;
+    line-height: 17px;
+    color: var(--sub);
+    word-break: break-all;
+  }
+
+  .row .summary .dot { margin-right: 2px; }
+
+  .chev {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-right: 1.6px solid var(--chevron);
+    border-bottom: 1.6px solid var(--chevron);
+    transform: rotate(-45deg);
+    margin-right: 2px;
+  }
+
+  /* ---- switch ---- */
+
+  .sw { position: relative; width: 44px; height: 26px; flex: none; }
+  .sw input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; z-index: 2; }
+
+  .sw span {
+    position: absolute;
+    inset: 0;
+    border-radius: 13px;
+    background: var(--switch-off);
+    transition: background .18s;
+  }
+
+  .sw span::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .22);
+    transition: transform .18s;
+  }
+
+  .sw input:checked + span { background: var(--accent); }
+  .sw input:checked + span::after { transform: translateX(18px); }
+
+  /* ---- disabled look (master switch off) ---- */
+
+  .off .row.follow { opacity: .38; pointer-events: none; }
+  .off .follow .sw { opacity: .8; }
+
+  /* ---- dialogs ---- */
+
+  .scrim {
+    position: absolute;
+    inset: 0;
+    background: var(--scrim);
+    display: none;
+    z-index: 20;
+  }
+
+  .scrim.show { display: block; }
+
+  .dlg {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 22;
+  }
+
+  .dlg.open { display: flex; }
+
+  .card {
+    width: 300px;
+    max-height: 76%;
+    background: var(--card);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, .35);
+  }
+
+  .card .head {
+    padding: 20px 20px 6px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--fg);
+  }
+
+  .card .body {
+    padding: 6px 20px 10px;
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--fg);
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .card .body::-webkit-scrollbar { display: none; }
+  .card .body .hint { margin-top: 8px; font-size: 12px; line-height: 18px; color: var(--sub); }
+  .card .body .message { white-space: pre-line; }
+
+  .field {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--fg);
+    background: var(--field);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    outline: none;
+  }
+
+  .field::placeholder { color: var(--sub); }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 6px 8px 10px;
+  }
+
+  .actions button {
+    font: inherit;
+    font-size: 15px;
+    color: var(--accent);
+    background: none;
+    border: 0;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .actions button:active { background: var(--field); }
+
+  /* single-choice list */
+
+  .choice {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 20px;
+    font-size: 15px;
+    color: var(--fg);
+    cursor: pointer;
+  }
+
+  .choice + .choice::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    right: 0;
+    top: 0;
+    height: 1px;
+    background: var(--line);
+  }
+
+  .choice .radio {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid var(--chevron);
+    display: grid;
+    place-items: center;
+  }
+
+  .choice.on .radio { border-color: var(--accent); }
+  .choice.on .radio::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  /* server page */
+
+  .page-dlg .card { height: 460px; }
+  .page-dlg .status { padding: 0 20px 8px; font-size: 12px; color: var(--sub); }
+  .page-dlg .nodes { flex: 1; overflow-y: auto; padding: 0 8px; scrollbar-width: none; }
+  .page-dlg .nodes::-webkit-scrollbar { display: none; }
+
+  .node {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+
+  .node:active { background: var(--field); }
+
+  .node .tick {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    border-radius: 50%;
+    border: 2px solid var(--chevron);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .node.on .tick { background: var(--accent); border-color: var(--accent); }
+
+  .node .meta { flex: 1; min-width: 0; }
+  .node .n { font-size: 14px; font-weight: 600; color: var(--fg); }
+  .node .u { margin-top: 2px; font-size: 11px; color: var(--sub); word-break: break-all; }
+
+  .page-dlg .hint2 { padding: 6px 20px 2px; font-size: 11px; line-height: 16px; color: var(--sub); }
+
+  .toast {
+    position: absolute;
+    left: 50%;
+    bottom: 64px;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, .78);
+    color: #fff;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .2s;
+    z-index: 60;
+    white-space: nowrap;
+  }
+
+  .toast.show { opacity: 1; }
+
+  /* ---- pushed settings page (模块信息) ---- */
+
+  .subpage {
+    position: absolute;
+    inset: 0;
+    z-index: 16;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    transform: translateX(100%);
+    transition: transform .24s cubic-bezier(.32, .72, 0, 1);
+  }
+
+  .subpage.open { transform: none; }
+
+  @media (max-width: 900px) {
+    .stage { gap: 28px; padding: 4px 8px 40px; }
+    .device { width: 360px; height: 760px; }
+  }
+</style>
+</head>
+<body data-theme="light">
+
+<div class="toolbar">
+  <div class="brand">B站空降助手 · 设置页预览</div>
+  <div class="tools">
+    <button id="theme">深色</button>
+  </div>
+</div>
+
+<main class="stage">
+  <!-- ================= 设置首页：入口在第一行 ================= -->
+  <div class="slot">
+    <div class="device">
+      <div class="screen" id="screen-entry">
+        <div class="appbar">
+          <button class="back" aria-label="返回">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="name">设置</div>
+        </div>
+
+        <div class="content">
+          <div class="sect">
+            <div class="group">
+              <div class="row" id="entryRow">
+                <div class="txt"><div class="title">空降助手</div></div>
+                <div class="chev"></div>
+              </div>
+              <div class="row static">
+                <div class="txt"><div class="title">账号资料</div></div>
+                <div class="chev"></div>
+              </div>
+              <div class="row static">
+                <div class="txt"><div class="title">消息设置</div></div>
+                <div class="chev"></div>
+              </div>
+              <div class="row static">
+                <div class="txt"><div class="title">推送设置</div></div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sect">
+            <div class="sect-title">通用</div>
+            <div class="group">
+              <div class="row static">
+                <div class="txt"><div class="title">播放设置</div></div>
+                <div class="chev"></div>
+              </div>
+              <div class="row static">
+                <div class="txt"><div class="title">隐私设置</div></div>
+                <div class="chev"></div>
+              </div>
+              <div class="row static">
+                <div class="txt"><div class="title">青少年模式</div></div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="caption">我的 → 设置（入口在首行）</div>
+  </div>
+
+  <!-- ================= 空降助手页 ================= -->
+  <div class="slot">
+    <div class="device">
+      <div class="screen" id="screen-module">
+        <div class="appbar">
+          <button class="back" aria-label="返回">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="name">空降助手</div>
+        </div>
+
+        <div class="content">
+          <!-- 常规 -->
+          <div class="sect">
+            <div class="sect-title">常规</div>
+            <div class="group">
+              <div class="row">
+                <div class="txt">
+                  <div class="title">启用空降助手</div>
+                  <div class="summary">使用社区数据跳过视频中的赞助广告、片头片尾等片段</div>
+                </div>
+                <label class="sw"><input type="checkbox" id="master" checked><span></span></label>
+              </div>
+              <div class="row follow" data-open="d-server">
+                <div class="txt">
+                  <div class="title">服务器地址</div>
+                  <div class="summary" id="serverSummary">https://bsb.prts.cc（+1 备用）</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+              <div class="row follow" data-open="d-custom">
+                <div class="txt">
+                  <div class="title">自定义服务器</div>
+                  <div class="summary">节点目录不可用时或自建服务器备用</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 行为 -->
+          <div class="sect">
+            <div class="sect-title">行为</div>
+            <div class="group">
+              <div class="row follow">
+                <div class="txt">
+                  <div class="title">跳过片段时自动点赞</div>
+                  <div class="summary">自动跳过一个片段时，自动给该视频点赞</div>
+                </div>
+                <label class="sw"><input type="checkbox" checked><span></span></label>
+              </div>
+              <div class="row follow">
+                <div class="txt">
+                  <div class="title">自动跳过时提示</div>
+                  <div class="summary">自动跳过一个片段时在播放器内提示</div>
+                </div>
+                <label class="sw"><input type="checkbox"><span></span></label>
+              </div>
+              <div class="row follow" data-open="d-min">
+                <div class="txt">
+                  <div class="title">最短片段时长</div>
+                  <div class="summary" id="minSummary">不限制片段时长</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 片段类别 -->
+          <div class="sect">
+            <div class="sect-title">片段类别</div>
+            <div class="group" id="cats"></div>
+          </div>
+
+          <!-- 创建新段 -->
+          <div class="sect">
+            <div class="sect-title">创建新段</div>
+            <div class="group">
+              <div class="row follow">
+                <div class="txt">
+                  <div class="title">显示创建按钮</div>
+                  <div class="summary">在播放器控制栏显示「创建片段」按钮</div>
+                </div>
+                <label class="sw"><input type="checkbox"><span></span></label>
+              </div>
+              <div class="row follow">
+                <div class="txt">
+                  <div class="title">显示投票按钮</div>
+                  <div class="summary">在播放器控制栏显示投票按钮（可逐段投票）</div>
+                </div>
+                <label class="sw"><input type="checkbox"><span></span></label>
+              </div>
+              <div class="row follow" data-open="d-id">
+                <div class="txt">
+                  <div class="title">私人用户 ID</div>
+                  <div class="summary">未设置（查看统计时自动生成）</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+              <div class="row follow" data-open="d-step">
+                <div class="txt">
+                  <div class="title">调整步进长度</div>
+                  <div class="summary">单位：100 毫秒</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 统计 -->
+          <div class="sect">
+            <div class="sect-title">统计</div>
+            <div class="group">
+              <div class="row follow">
+                <div class="txt">
+                  <div class="title">启用跳过次数统计跟踪</div>
+                  <div class="summary">每次跳过片段时向服务器发送一条统计，让片段提交者知道帮助了多少人</div>
+                </div>
+                <label class="sw"><input type="checkbox"><span></span></label>
+              </div>
+              <div class="row follow">
+                <div class="txt">
+                  <div class="title">服务不可用时 Toast 提示</div>
+                  <div class="summary">获取片段失败时提示服务器不可用</div>
+                </div>
+                <label class="sw"><input type="checkbox"><span></span></label>
+              </div>
+              <div class="row follow" data-open="d-created">
+                <div class="txt">
+                  <div class="title">我创建的片段</div>
+                  <div class="summary">点我查看贡献统计</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+              <div class="row follow" data-open="d-board">
+                <div class="txt">
+                  <div class="title">空降助手排行榜</div>
+                  <div class="summary">点我查看统计数据和贡献排行榜</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+              <div class="row follow" data-open="d-skips">
+                <div class="txt">
+                  <div class="title">已跳过片段</div>
+                  <div class="summary">共计 12 分 34 秒（8 个）</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 关于 -->
+          <div class="sect">
+            <div class="sect-title">关于</div>
+            <div class="group">
+              <div class="row" data-open="page-about">
+                <div class="txt">
+                  <div class="title">模块信息</div>
+                  <div class="summary">版本与鸣谢</div>
+                </div>
+                <div class="chev"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 二级页：模块信息 ===== -->
+        <div class="subpage" id="page-about">
+          <div class="appbar">
+            <button class="back" id="aboutBack" aria-label="返回">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="name">模块信息</div>
+          </div>
+
+          <div class="content">
+            <div class="sect">
+              <div class="sect-title">版本</div>
+              <div class="group">
+                <div class="row static">
+                  <div class="txt">
+                    <div class="title">模块版本</div>
+                    <div class="summary">1.1.0（11）</div>
+                  </div>
+                </div>
+                <div class="row static">
+                  <div class="txt">
+                    <div class="title">目标应用</div>
+                    <div class="summary">哔哩哔哩（tv.danmaku.bili）</div>
+                  </div>
+                </div>
+                <div class="row static">
+                  <div class="txt">
+                    <div class="title">适配版本</div>
+                    <div class="summary">9.22.0（其他版本自测）</div>
+                  </div>
+                </div>
+                <div class="row" data-toast="项目主页链接待补充">
+                  <div class="txt">
+                    <div class="title">项目主页</div>
+                    <div class="summary">开发者仓库主页</div>
+                  </div>
+                  <div class="chev"></div>
+                </div>
+                <div class="row" data-toast="捐赠链接待补充">
+                  <div class="txt">
+                    <div class="title">捐赠</div>
+                    <div class="summary">打赏支持开发者更新动力</div>
+                  </div>
+                  <div class="chev"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sect">
+              <div class="sect-title">鸣谢</div>
+              <div class="group">
+                <div class="row" data-toast="打开 BilibiliSponsorBlock 仓库">
+                  <div class="txt">
+                    <div class="title">BilibiliSponsorBlock</div>
+                    <div class="summary">小电视空降助手</div>
+                  </div>
+                  <div class="chev"></div>
+                </div>
+                <div class="row" data-toast="打开 server_list 仓库">
+                  <div class="txt">
+                    <div class="title">server_list</div>
+                    <div class="summary">Re: Bilibili Sponsor Block 服务器列表</div>
+                  </div>
+                  <div class="chev"></div>
+                </div>
+                <div class="row" data-toast="打开 BiliRoamingX 仓库">
+                  <div class="txt">
+                    <div class="title">BiliRoamingX</div>
+                    <div class="summary">哔哩漫游X</div>
+                  </div>
+                  <div class="chev"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== dialogs ===== -->
+        <div class="scrim"></div>
+
+        <!-- 片段类别 -->
+        <div class="dlg" id="d-mode">
+          <div class="card">
+            <div class="head" id="modeTitle">赞助广告</div>
+            <div class="body" style="padding:0 0 10px">
+              <div id="modeList"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 数字输入 -->
+        <div class="dlg" id="d-min">
+          <div class="card">
+            <div class="head">最短片段时长</div>
+            <div class="body">
+              <input class="field" id="minInput" value="0" inputmode="numeric">
+              <div class="hint">单位：秒，留空或 0 表示不限制</div>
+            </div>
+            <div class="actions">
+              <button data-close>取消</button>
+              <button data-reset="min">恢复默认</button>
+              <button data-save="min">确定</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="dlg" id="d-step">
+          <div class="card">
+            <div class="head">调整步进长度</div>
+            <div class="body">
+              <input class="field" id="stepInput" value="100" inputmode="numeric">
+              <div class="hint">请输入 50 到 60000 之间的整数（毫秒）</div>
+            </div>
+            <div class="actions">
+              <button data-close>取消</button>
+              <button data-reset="step">恢复默认</button>
+              <button data-save="step">确定</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 私人用户 ID -->
+        <div class="dlg" id="d-id">
+          <div class="card">
+            <div class="head">私人用户 ID</div>
+            <div class="body">
+              <input class="field" placeholder="留空则自动生成">
+              <div class="hint">用于统计、投票、创建片段时标识用户</div>
+            </div>
+            <div class="actions">
+              <button data-close>取消</button>
+              <button data-save="id">确定</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 自定义服务器 -->
+        <div class="dlg" id="d-custom">
+          <div class="card">
+            <div class="head">自定义服务器</div>
+            <div class="body">
+              <input class="field" placeholder="https://bsb.prts.cc">
+              <div class="hint">节点目录不可用时或自建服务器备用。留空则使用节点列表中的地址（当前：https://bsb.prts.cc）</div>
+            </div>
+            <div class="actions">
+              <button data-close>取消</button>
+              <button data-reset="custom">恢复默认</button>
+              <button data-save="custom">确定</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 服务器地址 -->
+        <div class="dlg page-dlg" id="d-server">
+          <div class="card">
+            <div class="head">服务器地址</div>
+            <div class="status" id="serverStatus">已测速 4/5 个节点</div>
+            <div class="nodes" id="serverNodes"></div>
+            <div class="hint2">默认只用第一个勾选的节点；再勾选一个作为备用，主节点失败时才会用到。</div>
+            <div class="actions" style="justify-content:space-between;padding:2px 8px 8px">
+              <button id="reprobe">重新测速</button>
+              <button data-save="server">保存</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 排行榜 -->
+        <div class="dlg" id="d-board">
+          <div class="card">
+            <div class="head">空降助手排行榜</div>
+            <div class="body" id="boardBody" style="padding:4px 32px 8px;font-size:14px;line-height:22px">
+今日全站：跳过 12,840 次，节省 3 小时 12 分 8 秒
+
+今日节省榜
+1. 琳酱今天也要早睡  42 分 10 秒
+2. 空降小助手  38 分 2 秒
+3. 看番不跳OP  31 分 45 秒
+4. 一只小电视  27 分 30 秒
+5. 夜行列车  24 分 6 秒
+6. 白学家  19 分 51 秒
+7. 三次元难民  17 分 3 秒
+8. 弹幕护法  14 分 28 秒
+9. 图鉴收集者  12 分 40 秒
+10. 深夜补番人  10 分 12 秒
+
+今日贡献榜
+1. 片段搬运工  18 个
+2. 社区维护者  15 个
+3. 夜行列车  12 个
+4. 白学家  9 个
+5. 空降小助手  7 个</div>
+            <div class="actions"><button data-close>关闭</button></div>
+          </div>
+        </div>
+
+        <!-- 已跳过片段 -->
+        <div class="dlg" id="d-skips">
+          <div class="card">
+            <div class="head">已跳过片段</div>
+            <div class="body"><div class="message">已跳过片段：8 个
+节省时间：12 分 34 秒</div></div>
+            <div class="actions"><button data-close>关闭</button></div>
+          </div>
+        </div>
+
+        <!-- 我创建的片段 -->
+        <div class="dlg" id="d-created">
+          <div class="card">
+            <div class="head">我创建的片段</div>
+            <div class="body"><div class="message">贡献片段：3 个
+节省时间：46 分 12 秒
+被跳过次数：1,204 次</div></div>
+            <div class="actions"><button data-close>关闭</button></div>
+          </div>
+        </div>
+
+        <div class="toast" id="toast"></div>
+      </div>
+    </div>
+    <div class="caption">我的 → 设置 → 空降助手</div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('theme');
+  themeBtn.addEventListener('click', () => {
+    const dark = document.body.dataset.theme !== 'dark';
+    document.body.dataset.theme = dark ? 'dark' : 'light';
+    themeBtn.textContent = dark ? '浅色' : '深色';
+  });
+
+  /* ---- categories, mirroring Prefs.CATEGORIES ---- */
+  const CATS = [
+    { key: 'sponsor',     label: '赞助广告',      color: '#00D400', mode: '自动跳过' },
+    { key: 'selfpromo',   label: '无偿/自我推广', color: '#FFFF00', mode: '手动跳过' },
+    { key: 'intro',       label: '过场/开场动画', color: '#00FFFF', mode: '手动跳过' },
+    { key: 'outro',       label: '鸣谢/结束画面', color: '#0202ED', mode: '手动跳过' },
+    { key: 'preview',     label: '回顾/概要',     color: '#008FD6', mode: '手动跳过' },
+    { key: 'interaction', label: '三连/互动提醒', color: '#CC00FF', mode: '手动跳过' },
+  ];
+  const MODES = ['自动跳过', '自动跳过一次', '手动跳过', '仅在进度条显示', '禁用'];
+
+  const catBox = document.getElementById('cats');
+  CATS.forEach((c) => {
+    const row = document.createElement('div');
+    row.className = 'row follow';
+    row.dataset.cat = c.key;
+    row.innerHTML = `<div class="txt">
+        <div class="title">${c.label}</div>
+        <div class="summary"><span class="dot" style="color:${c.color}">■</span> ${c.mode}</div>
+      </div><div class="chev"></div>`;
+    row.addEventListener('click', () => openMode(c));
+    catBox.appendChild(row);
+  });
+
+  /* ---- dialog plumbing ---- */
+  const screen = document.getElementById('screen-module');
+  const scrim = screen.querySelector('.scrim');
+  let current = null;
+
+  function close() {
+    if (current) current.classList.remove('open');
+    current = null;
+    scrim.classList.remove('show');
+  }
+
+  function open(id) {
+    close();
+    const dlg = document.getElementById(id);
+    if (!dlg) return;
+    current = dlg;
+    scrim.classList.add('show');
+    dlg.classList.add('open');
+  }
+
+  scrim.addEventListener('click', close);
+  screen.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', close));
+
+  function toast(text) {
+    const el = document.getElementById('toast');
+    el.textContent = text;
+    el.classList.add('show');
+    clearTimeout(el._t);
+    el._t = setTimeout(() => el.classList.remove('show'), 1400);
+  }
+
+  /* ---- mode chooser ---- */
+  const modeTitle = document.getElementById('modeTitle');
+  const modeList = document.getElementById('modeList');
+
+  function openMode(cat) {
+    modeTitle.textContent = cat.label;
+    modeList.innerHTML = '';
+    MODES.forEach((m) => {
+      const item = document.createElement('div');
+      item.className = 'choice' + (m === cat.mode ? ' on' : '');
+      item.innerHTML = `<span class="radio"></span><span>${m}</span>`;
+      item.addEventListener('click', () => {
+        cat.mode = m;
+        const row = catBox.querySelector(`[data-cat="${cat.key}"] .summary`);
+        row.innerHTML = `<span class="dot" style="color:${cat.color}">■</span> ${m}`;
+        close();
+      });
+      modeList.appendChild(item);
+    });
+    open('d-mode');
+  }
+
+  /* ---- server page ---- */
+  const NODES = [
+    { owner: 'BSB 主节点', region: '全球', url: 'https://bsb.prts.cc', latency: '32 ms', state: '快速', on: true, order: 1 },
+    { owner: 'BSB 镜像',   region: '亚太', url: 'https://sb.bsbsb.top', latency: '76 ms', state: '快速', on: true, order: 2 },
+    { owner: 'Nanao',      region: '亚太', url: 'https://sb.nanao.moe', latency: '128 ms', state: '快速', on: false },
+    { owner: 'MrWang',     region: '亚太', url: 'https://bsb.mrwang.icu', latency: '246 ms', state: '一般', on: false },
+    { owner: 'SponsorBlock CN', region: '中国大陆', url: 'https://bsb.example.cn', latency: '超时', state: '不可用', on: false },
+  ];
+
+  const nodeBox = document.getElementById('serverNodes');
+  function renderNodes() {
+    nodeBox.innerHTML = '';
+    NODES.forEach((n) => {
+      const row = document.createElement('div');
+      row.className = 'node' + (n.on ? ' on' : '');
+      row.innerHTML = `<span class="tick">${n.on ? n.order : ''}</span>
+        <div class="meta">
+          <div class="n">${n.owner} · ${n.region}</div>
+          <div class="u">${n.url}&nbsp;&nbsp;${n.latency} · ${n.state}</div>
+        </div>`;
+      row.addEventListener('click', () => {
+        if (n.on) {
+          n.on = false;
+        } else {
+          NODES.forEach((o) => (o.on = false));
+          n.on = true;
+        }
+        NODES.filter((o) => o.on).forEach((o, i) => (o.order = i + 1));
+        renderNodes();
+      });
+      nodeBox.appendChild(row);
+    });
+  }
+  renderNodes();
+
+  document.getElementById('reprobe').addEventListener('click', () => {
+    document.getElementById('serverStatus').textContent = '正在测速…';
+    setTimeout(() => {
+      document.getElementById('serverStatus').textContent = '已测速 4/5 个节点';
+      toast('节点已重新测速');
+    }, 900);
+  });
+
+  /* ---- rows ---- */
+  const aboutPage = document.getElementById('page-about');
+  document.getElementById('aboutBack').addEventListener('click', () => {
+    aboutPage.classList.remove('open');
+  });
+
+  screen.querySelectorAll('[data-open]').forEach((row) => {
+    row.addEventListener('click', () => {
+      if (row.dataset.open === 'page-about') {
+        aboutPage.classList.add('open');
+        return;
+      }
+      if (row.dataset.open === 'd-server') {
+        document.getElementById('serverStatus').textContent = '已测速 4/5 个节点';
+      }
+      open(row.dataset.open);
+    });
+  });
+
+  screen.querySelectorAll('[data-toast]').forEach((row) => {
+    row.addEventListener('click', () => toast(row.dataset.toast));
+  });
+
+  /* ---- number dialogs ---- */
+  document.querySelector('[data-save="min"]').addEventListener('click', () => {
+    const v = Math.max(0, parseInt(document.getElementById('minInput').value || '0', 10) || 0);
+    document.getElementById('minSummary').textContent =
+      v <= 0 ? '不限制片段时长' : `忽略短于 ${v} 秒的片段`;
+    close();
+  });
+  document.querySelector('[data-reset="min"]').addEventListener('click', () => {
+    document.getElementById('minInput').value = '0';
+    document.getElementById('minSummary').textContent = '不限制片段时长';
+    close();
+  });
+
+  document.querySelector('[data-save="step"]').addEventListener('click', () => {
+    let v = parseInt(document.getElementById('stepInput').value || '100', 10) || 100;
+    v = Math.min(60000, Math.max(50, v));
+    document.getElementById('stepInput').value = String(v);
+    const row = document.querySelector('[data-open="d-step"] .summary');
+    row.textContent = `单位：${v} 毫秒`;
+    close();
+  });
+  document.querySelector('[data-reset="step"]').addEventListener('click', () => {
+    document.getElementById('stepInput').value = '100';
+    document.querySelector('[data-open="d-step"] .summary').textContent = '单位：100 毫秒';
+    close();
+  });
+
+  document.querySelector('[data-save="id"]').addEventListener('click', close);
+  document.querySelector('[data-save="custom"]').addEventListener('click', close);
+  document.querySelector('[data-reset="custom"]').addEventListener('click', close);
+  document.querySelector('[data-save="server"]').addEventListener('click', () => {
+    const on = NODES.filter((n) => n.on);
+    const first = on[0];
+    const summary = document.getElementById('serverSummary');
+    if (!first) {
+      summary.textContent = 'https://bsb.prts.cc';
+    } else if (on.length === 1) {
+      summary.textContent = first.url;
+    } else {
+      summary.textContent = `${first.url}（+${on.length - 1} 备用）`;
+    }
+    close();
+  });
+
+  /* ---- master switch ---- */
+  const master = document.getElementById('master');
+  master.addEventListener('change', () => {
+    screen.classList.toggle('off', !master.checked);
+  });
+
+  /* ---- entry row ---- */
+  document.getElementById('entryRow').addEventListener('click', () => {
+    const target = document.getElementById('screen-module');
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    target.animate(
+      [{ boxShadow: 'inset 0 0 0 2px rgba(251,114,153,.9)' }, { boxShadow: 'inset 0 0 0 2px rgba(251,114,153,0)' }],
+      { duration: 900, easing: 'ease-out' }
+    );
+  });
+})();
+</script>
+</body>
+</html>
