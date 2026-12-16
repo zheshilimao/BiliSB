@@ -120,6 +120,19 @@ object Prefs {
 
     fun privateId(): String = sp.getString(KEY_PRIVATE_ID, "").orEmpty().trim()
 
+    /**
+     * 服务端不返回「我投了什么」，本地记一份，切集或冷启动后高亮还在。
+     * 只在回读确认票数真的变了之后才写，免得把被服务端静默丢弃的投票也记成已投。
+     */
+    fun myVote(uuid: String): Int = if (uuid.isEmpty()) 0 else sp.getInt("sb_vote_$uuid", 0)
+
+    fun putMyVote(uuid: String, type: Int) {
+        if (uuid.isEmpty()) return
+        val edit = sp.edit()
+        if (type == 0) edit.remove("sb_vote_$uuid") else edit.putInt("sb_vote_$uuid", type)
+        edit.apply()
+    }
+
     fun skipCount(): Int = sp.getInt(KEY_SKIP_COUNT, 0)
 
     fun savedMs(): Long = sp.getLong(KEY_SAVED_MS, 0L)

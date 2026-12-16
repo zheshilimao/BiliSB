@@ -13,8 +13,8 @@ android {
         applicationId = "io.github.zheshilimao.biliSB.lsposed"
         minSdk = 28
         targetSdk = 37
-        versionCode = 11
-        versionName = "1.1.0"
+        versionCode = 12
+        versionName = "1.2.0"
     }
 
     // The module is signed with the same debug key the debug build used, so a

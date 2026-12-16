@@ -116,7 +116,13 @@ class ServerPage(
         // The node list is built and measured in the same frame the dialog
         // appears, which makes the scale/fade transition stutter. The page is
         // opened deliberately, so it can simply pop in.
-        window.setWindowAnimations(0)
+        //
+        // `setWindowAnimations(0)` does not work: PhoneWindow.generateLayout()
+        // treats 0 as "unset" and fills it back in from the theme
+        // (R.styleable.Window_windowAnimationStyle). Point it at a framework
+        // style that defines no windowEnter/windowExitAnimation instead, which
+        // yields a null animation.
+        window.setWindowAnimations(android.R.style.TextAppearance)
         panel.setOnShowListener {
             val metrics = activity.resources.displayMetrics
             window.setLayout(
@@ -128,6 +134,11 @@ class ServerPage(
     }
 
     private fun panelColor(context: android.content.Context, window: android.view.Window): Int {
+        val night = (context.resources.configuration.uiMode and
+            android.content.res.Configuration.UI_MODE_NIGHT_MASK) ==
+            android.content.res.Configuration.UI_MODE_NIGHT_YES
+        // 与设置页、排行榜弹窗统一：夜间固定同一种面板色。
+        if (night) return 0xFF1E1E24.toInt()
         val background = window.decorView.background
         if (background is android.graphics.drawable.ColorDrawable) return background.color
         val attr = TypedValue()

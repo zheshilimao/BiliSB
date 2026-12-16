@@ -456,7 +456,7 @@ class SbHomeFragment : PreferenceFragmentCompat() {
             val inset = dp(6)
             window.setBackgroundDrawable(InsetDrawable(panel, inset, inset, inset, inset))
             val width = minOf(
-                dp(300),
+                dp(320),
                 (context.resources.displayMetrics.widthPixels * 0.88f).toInt(),
             )
             window.setLayout(width, ViewGroup.LayoutParams.WRAP_CONTENT)
@@ -464,8 +464,24 @@ class SbHomeFragment : PreferenceFragmentCompat() {
         return dialog
     }
 
-    /** The host's dialog surface colour, so dark mode keeps working. */
+    /** 深色模式下统一的面板底色，与 BiliRoamingX 的 UiKit.showCard 一致。 */
+    private val nightPanel = 0xFF1E1E24.toInt()
+
+    /** Whether the context is running in dark mode. */
+    private fun isNightMode(context: Context): Boolean =
+        (context.resources.configuration.uiMode and
+            android.content.res.Configuration.UI_MODE_NIGHT_MASK) ==
+            android.content.res.Configuration.UI_MODE_NIGHT_YES
+
+    /**
+     * The host's dialog surface colour, so dark mode keeps working.
+     *
+     * 深色模式用一个固定卡片色：宿主那边解析出来的 decor 背景在夜间经常是纯黑
+     * 或半透明，和圆角卡片叠在一起发灰；固定成 `#1E1E24` 后，设置页、节点页和
+     * 排行榜的弹窗都是同一种面板色。
+     */
     private fun dialogPanelColor(context: Context, window: android.view.Window): Int {
+        if (isNightMode(context)) return nightPanel
         val background = window.decorView.background
         if (background is android.graphics.drawable.ColorDrawable) return background.color
         val attr = TypedValue()

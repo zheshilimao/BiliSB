@@ -119,13 +119,18 @@ object SbApi {
 
     fun vote(uuid: String, type: Int): Boolean {
         if (uuid.isBlank()) return false
+        var host = ""
         val result = Servers.withFailover { server ->
+            host = server
             val url = "$server/api/voteOnSponsorTime" +
                 "?UUID=${Http.encode(uuid)}" +
                 "&userID=${Http.encode(Prefs.privateUserId())}" +
                 "&type=$type"
             Http.post(url, "", headers)
         }
+        // 服务端对**不计数**的投票也回 `200` + 空体（非 VIP 且没提交过同类片段时
+        // `ableToVote` 为 false，静默丢弃），所以这里只能记日志，成功与否要看回读的票数。
+        Env.log("vote: uuid=$uuid type=$type host=$host body=${result?.take(120)}")
         return result != null
     }
 

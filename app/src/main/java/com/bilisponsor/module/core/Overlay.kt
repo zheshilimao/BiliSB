@@ -40,6 +40,10 @@ object Overlay {
     private const val CARD_BG = 0xF0121212.toInt()
     private const val MAX_SCROLL_FRACTION = 0.46f
 
+    /** 同一片段正在投票时忽略重复点击，免得两次请求互相回滚／刷掉状态。 */
+    private val voting: MutableSet<String> =
+        java.util.Collections.synchronizedSet(HashSet())
+
     /** Extra lift for the cards while the player is in fullscreen (landscape). */
     private const val FULLSCREEN_LIFT_DP = 28
 
@@ -367,7 +371,7 @@ object Overlay {
 
         val panel = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(activity.dp(12), activity.dp(12), activity.dp(12), activity.dp(10))
+            setPadding(activity.dp(12), activity.dp(12), activity.dp(16), activity.dp(10))
             isClickable = true
             background = GradientDrawable().apply {
                 cornerRadius = activity.dp(14).toFloat()
@@ -423,6 +427,8 @@ object Overlay {
                 setTextColor(DIM)
                 includeFontPadding = false
                 setPadding(activity.dp(8), 0, 0, 0)
+                // 票数永远是一行：卡片宽度是量出来的，窄了也不许把「12 票」折成两行。
+                maxLines = 1
             }
             top.addView(score)
             row.addView(top)
@@ -478,8 +484,19 @@ object Overlay {
             setOnClickListener { closePanel() }
         })
 
-        val width = minOf(activity.dp(272), metrics.widthPixels - activity.dp(24))
-        addCard(widget, panel, width, liftDp = 26)
+        // 卡片宽度按内容量：以前固定 272dp，行里的内容只占左边一小段，右侧
+        // 留出一大块空白。先按最大可用宽度量一遍，再取实际宽度。
+        val maxWidth = minOf(activity.dp(272), metrics.widthPixels - activity.dp(24))
+        addCard(widget, panel, contentWidth(panel, maxWidth), liftDp = 26)
+    }
+
+    /** 按内容量一次卡片宽度，上限 [maxWidth]。 */
+    private fun contentWidth(card: View, maxWidth: Int): Int {
+        card.measure(
+            View.MeasureSpec.makeMeasureSpec(maxWidth, View.MeasureSpec.AT_MOST),
+            View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED),
+        )
+        return card.measuredWidth.coerceIn(1, maxWidth)
     }
 
     private fun voteIcon(context: Context, path: String, label: String): ImageView =
@@ -503,31 +520,49 @@ object Overlay {
 
     /**
      * Sends one vote; choosing the same direction again removes it, matching
-     * the server's type 20. The local score is adjusted immediately and rolled
-     * back if the request fails.
+     * the server's type 20.
+     *
+     * ## 为什么投完还要回读票数
+     *
+     * SponsorBlock 的 `voteOnSponsorTime` 对**不计数**的投票也回 `200` + 空体：
+     * 非 VIP 且没提交过同类片段时服务端把票静默丢掉（`ableToVote` 为 false）。
+     * 只看 HTTP 成功就会骗自己「已投票」。所以投完再拉一次片段列表，票数没动就
+     * 撤销本地状态并如实提示，动了才留下高亮。
      */
     private fun vote(segment: SbApi.Segment, type: Int, onChanged: () -> Unit) {
+        if (!voting.add(segment.uuid)) return
         val previous = Engine.myVote(segment.uuid)
-        val next = if (previous == type) 20 else type
-        val state = when (next) {
-            1 -> 1
-            0 -> -1
-            else -> 0
-        }
+        // 本地状态是 1 / -1 / 0，接口的 type 是 1（赞成）/ 0（反对）/ 20（取消）：
+        // 两者对「反对」的写法不同，不能直接比较。以前用 `previous == type` 判断，
+        // 没投过票时 previous 是 0，点反对就永远被当成「取消投票」。
+        val target = if (type == 1) 1 else -1
+        val cancel = previous == target
+        val next = if (cancel) 20 else type
+        val state = if (cancel) 0 else target
         val delta = state - previous
+        val baseline = segment.votes
         Engine.setMyVote(segment.uuid, state)
         Engine.addVoteDelta(segment.uuid, delta)
         onChanged()
         Thread {
             val ok = runCatching { SbApi.vote(segment.uuid, next) }.getOrDefault(false)
+            val serverVotes = if (ok) Engine.refreshVotes(segment.uuid) else null
             Env.main.post {
-                if (ok) {
-                    Env.toast(if (next == 20) "已取消投票" else "已投票")
-                } else {
-                    Engine.setMyVote(segment.uuid, previous)
-                    Engine.addVoteDelta(segment.uuid, -delta)
-                    Env.toast("投票失败或已投过票")
+                when {
+                    !ok -> {
+                        Engine.setMyVote(segment.uuid, previous)
+                        Engine.addVoteDelta(segment.uuid, -delta)
+                        Env.toast("投票失败，请检查网络")
+                    }
+                    // 服务端收下了但没有改动票数：非 VIP 且没在同分类提交过片段时
+                    // 服务端把票静默丢弃，这里如实说，而不是报「已投票」。
+                    serverVotes != null && next != 20 && serverVotes == baseline -> {
+                        Engine.setMyVote(segment.uuid, previous)
+                        Env.toast("服务端未记录投票（需先提交过片段）")
+                    }
+                    else -> Env.toast(if (next == 20) "已取消投票" else "已投票")
                 }
+                voting.remove(segment.uuid)
                 onChanged()
             }
         }.also { it.isDaemon = true }.start()

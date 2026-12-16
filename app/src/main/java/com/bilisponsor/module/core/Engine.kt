@@ -487,6 +487,8 @@ object Engine {
 
     fun setMyVote(uuid: String, type: Int) {
         session?.myVotes?.put(uuid, type)
+        // 服务端查不到「我投了什么」，本地记一份，冷启动后高亮还在。
+        Prefs.putMyVote(uuid, type)
     }
 
     /** Local +1/-1 that has not been reflected by the server payload yet. */
@@ -497,6 +499,24 @@ object Engine {
 
     fun scoreOf(segment: SbApi.Segment): Int =
         segment.votes + (session?.voteDeltas?.get(segment.uuid) ?: 0)
+
+    /**
+     * 投票后回读服务端票数。
+     *
+     * 返回该片段的最新 `votes`；网络失败、片段已被删除或会话已经切换时返回
+     * `null`。同时把服务端真值写回会话里的片段、清掉本地临时偏移 —— 从此界面
+     * 显示的是服务端的数字，而不是我们猜的。
+     */
+    fun refreshVotes(uuid: String): Int? {
+        val current = session ?: return null
+        val fresh = runCatching { SbApi.fetchSegments(current.bvid, current.cid) }.getOrNull()
+            ?: return null
+        if (session !== current) return null
+        val found = fresh.firstOrNull { it.uuid == uuid } ?: return null
+        current.segments.firstOrNull { it.uuid == uuid }?.votes = found.votes
+        current.voteDeltas.remove(uuid)
+        return found.votes
+    }
 
     /** Re-fetches the segment list (used right after a successful submit). */
     fun reloadSegments() {
@@ -523,6 +543,7 @@ object Engine {
         val cached = if (force) null else synchronized(segmentCache) { segmentCache[key] }
         if (cached != null && SystemClock.elapsedRealtime() - cached.at < SEGMENT_CACHE_TTL_MS) {
             target.segments = cached.segments
+            restoreVotes(target)
             target.loaded = true
             target.loading = false
             target.skippedOnce.clear()
@@ -551,6 +572,8 @@ object Engine {
                 }
             }
             target.segments = segments
+            // 冷启动后恢复自己的投票高亮（服务端不提供「我投了什么」）。
+            restoreVotes(target)
             target.loaded = true
             target.loading = false
             target.skippedOnce.clear()
@@ -565,6 +588,16 @@ object Engine {
                 // Segments arrived (or failed): the vote icon appears only for a
                 // video that actually has some.
                 BarInjector.refresh()
+            }
+        }
+    }
+
+    /** 把本地记住的自己的投票灌进新会话（缓存分支和网络分支都要走）。 */
+    private fun restoreVotes(target: Session) {
+        for (segment in target.segments) {
+            val saved = Prefs.myVote(segment.uuid)
+            if (saved != 0 && target.myVotes[segment.uuid] == null) {
+                target.myVotes[segment.uuid] = saved
             }
         }
     }
